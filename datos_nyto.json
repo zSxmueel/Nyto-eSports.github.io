@@ -1251,7 +1251,13 @@
      6.7
     ]
    },
-   "mvps": 6
+   "mvps": 6,
+   "partidos": {
+    "vpg": 26,
+    "vpcl": 14,
+    "afj": 19,
+    "ecl": 19
+   }
   },
   "nytoilcapitano": {
    "nombre": "Nytoilcapitano",
@@ -1358,7 +1364,13 @@
      6.8
     ]
    },
-   "mvps": 11
+   "mvps": 11,
+   "partidos": {
+    "vpg": 28,
+    "vpcl": 15,
+    "afj": 19,
+    "ecl": 20
+   }
   },
   "chr21a": {
    "nombre": "chr21a",
@@ -1434,7 +1446,13 @@
      7.8
     ]
    },
-   "mvps": 4
+   "mvps": 4,
+   "partidos": {
+    "vpg": 16,
+    "vpcl": 9,
+    "afj": 13,
+    "ecl": 12
+   }
   },
   "diegogarciac_10": {
    "nombre": "DiegoGarciaC_10",
@@ -1516,7 +1534,13 @@
      3.0
     ]
    },
-   "mvps": 2
+   "mvps": 2,
+   "partidos": {
+    "vpg": 18,
+    "vpcl": 11,
+    "afj": 13,
+    "ecl": 14
+   }
   },
   "cerealsquash664": {
    "nombre": "CerealSquash664",
@@ -1624,7 +1648,13 @@
      7.2
     ]
    },
-   "mvps": 5
+   "mvps": 5,
+   "partidos": {
+    "vpg": 28,
+    "vpcl": 15,
+    "afj": 19,
+    "ecl": 20
+   }
   },
   "clykzi60hz": {
    "nombre": "Clykzi60hz",
@@ -1715,7 +1745,13 @@
      8.3
     ]
    },
-   "mvps": 9
+   "mvps": 9,
+   "partidos": {
+    "vpg": 22,
+    "vpcl": 11,
+    "afj": 17,
+    "ecl": 17
+   }
   },
   "rossetee_23": {
    "nombre": "ROSSETEE_23",
@@ -1803,7 +1839,13 @@
      3.0
     ]
    },
-   "mvps": 13
+   "mvps": 13,
+   "partidos": {
+    "vpg": 20,
+    "vpcl": 12,
+    "afj": 14,
+    "ecl": 16
+   }
   },
   "m4riiette": {
    "nombre": "m4riiette",
@@ -1821,6 +1863,7 @@
    },
    "notas": {
     "vpg": [
+     7.5,
      6.8,
      6.9,
      7.3,
@@ -1868,7 +1911,13 @@
      7.1
     ]
    },
-   "mvps": 1
+   "mvps": 1,
+   "partidos": {
+    "vpg": 12,
+    "vpcl": 10,
+    "afj": 8,
+    "ecl": 10
+   }
   },
   "zsxmueeel-": {
    "nombre": "zSxmueeel-",
@@ -1964,7 +2013,13 @@
      8.1
     ]
    },
-   "mvps": 7
+   "mvps": 7,
+   "partidos": {
+    "vpg": 24,
+    "vpcl": 14,
+    "afj": 16,
+    "ecl": 16
+   }
   },
   "cadizceuta": {
    "nombre": "cadizceuta",
@@ -2027,7 +2082,13 @@
      4.7
     ]
    },
-   "mvps": 1
+   "mvps": 1,
+   "partidos": {
+    "vpg": 13,
+    "vpcl": 8,
+    "afj": 7,
+    "ecl": 9
+   }
   },
   "junioor7": {
    "nombre": "juniOor7",
@@ -2069,7 +2130,13 @@
      7.3
     ]
    },
-   "mvps": 0
+   "mvps": 0,
+   "partidos": {
+    "vpg": 3,
+    "vpcl": 4,
+    "afj": 4,
+    "ecl": 5
+   }
   },
   "whaleskillers": {
    "nombre": "whaleskillers",
@@ -2135,7 +2202,13 @@
      7.4
     ]
    },
-   "mvps": 4
+   "mvps": 4,
+   "partidos": {
+    "vpg": 14,
+    "vpcl": 7,
+    "afj": 9,
+    "ecl": 10
+   }
   },
   "agrafeee-": {
    "nombre": "Agrafeee-",
@@ -2214,7 +2287,13 @@
      5.6
     ]
    },
-   "mvps": 0
+   "mvps": 0,
+   "partidos": {
+    "vpg": 19,
+    "vpcl": 7,
+    "afj": 13,
+    "ecl": 14
+   }
   },
   "zxabieer-": {
    "nombre": "zXabieer-",
@@ -2262,7 +2341,13 @@
      7.8
     ]
    },
-   "mvps": 5
+   "mvps": 5,
+   "partidos": {
+    "vpg": 8,
+    "vpcl": 4,
+    "afj": 5,
+    "ecl": 5
+   }
   },
   "monkey_d_gameer": {
    "nombre": "Monkey_D_gameer",
@@ -2321,7 +2406,13 @@
      7.6
     ]
    },
-   "mvps": 0
+   "mvps": 0,
+   "partidos": {
+    "vpg": 12,
+    "vpcl": 6,
+    "afj": 7,
+    "ecl": 8
+   }
   },
   "jimmi_baek": {
    "nombre": "Jimmi_Baek",
@@ -2418,28 +2509,13 @@
      6.6
     ]
    },
-   "mvps": 12
-  },
-  "djrioam": {
-   "nombre": "djrioam",
-   "goles": {
-    "vpg": 0,
-    "vpcl": 0,
-    "afj": 0,
-    "ecl": 0
-   },
-   "asistencias": {
-    "vpg": 0,
-    "vpcl": 0,
-    "afj": 0,
-    "ecl": 0
-   },
-   "notas": {
-    "vpg": [
-     7.5
-    ]
-   },
-   "mvps": 0
+   "mvps": 12,
+   "partidos": {
+    "vpg": 27,
+    "vpcl": 12,
+    "afj": 16,
+    "ecl": 16
+   }
   },
   "xcabellobf": {
    "nombre": "xCabelloBF",
@@ -2488,7 +2564,13 @@
      7.5
     ]
    },
-   "mvps": 0
+   "mvps": 0,
+   "partidos": {
+    "vpg": 10,
+    "vpcl": 3,
+    "afj": 5,
+    "ecl": 6
+   }
   },
   "patas_saladas0": {
    "nombre": "patas_saladas0",
@@ -2528,7 +2610,13 @@
      6.9
     ]
    },
-   "mvps": 2
+   "mvps": 2,
+   "partidos": {
+    "vpg": 6,
+    "vpcl": 2,
+    "afj": 4,
+    "ecl": 3
+   }
   }
  },
  "palmares": [],

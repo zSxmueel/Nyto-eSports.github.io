@@ -1260,6 +1260,7 @@
             pl.ratings[l] = (src.notas && src.notas[l]) || [];
           });
           pl.mvps = src.mvps || 0;
+          pl.pj = src.partidos ? { afj: src.partidos.afj || 0, vpcl: src.partidos.vpcl || 0, vpg: src.partidos.vpg || 0, ecl: src.partidos.ecl || 0 } : null;
         });
         renderAllStats();
       }
@@ -1389,7 +1390,8 @@
     }
 
     function getGamesPlayed(player) {
-      // Partidos con estadísticas registradas (los ganados por incomparecencia no cuentan)
+      // Partidos jugados (los ganados por incomparecencia no cuentan); si hay recuento oficial se usa ese
+      if (player.pj) return ['afj', 'vpcl', 'vpg', 'ecl'].reduce((a, k) => a + (player.pj[k] || 0), 0);
       return ['afj', 'vpcl', 'vpg', 'ecl'].flatMap(k => [].concat(player.ratings[k] || [])).filter(v => v > 0).length;
     }
 
@@ -1745,7 +1747,7 @@
       if (!box) return;
       let h = '<div class="perf-box"><h4>' + plusEsc(tr('Rendimiento por competición')) + '</h4><table class="perf-tbl"><tr><th></th><th>' + plusEsc(tr('PJ')) + '</th><th>' + plusEsc(tr('Goles')) + '</th><th>' + plusEsc(tr('Asist.')) + '</th><th>' + plusEsc(tr('Nota')) + '</th></tr>';
       PLUS_LIGAS.forEach(l => {
-        const r = (p.ratings[l] || []).filter(v => v > 0), n = r.length;
+        const r = (p.ratings[l] || []).filter(v => v > 0), n = p.pj ? (p.pj[l] || 0) : r.length;
         h += '<tr><td><i style="display:inline-block;width:9px;height:9px;border-radius:50%;background:' + PLUS_COLOR[l] + ';margin-right:.4rem"></i>' + l.toUpperCase() + '</td><td>' + n + '</td><td>' + ((p.goals[l]) || 0) + '</td><td>' + ((p.assists[l]) || 0) + '</td><td>' + (n ? (r.reduce((s, v) => s + v, 0) / n).toFixed(2) : '-') + '</td></tr>';
       });
       h += '</table>';
