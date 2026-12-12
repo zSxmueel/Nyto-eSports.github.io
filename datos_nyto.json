@@ -2620,5 +2620,15 @@
   }
  },
  "palmares": [],
- "actualizado": "12/12/2026 10:54"
+ "actualizado": "12/12/2026 10:54",
+ "copa": [
+  {
+   "competicion": "Copa VPCL",
+   "fecha": "2026-11-26",
+   "local": "NYTO eSports",
+   "visitante": "Los Inkapaces",
+   "gl": 2,
+   "gv": 0
+  }
+ ]
 }
