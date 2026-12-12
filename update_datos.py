@@ -18,6 +18,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
@@ -52,12 +53,23 @@ DEC = json.JSONDecoder()
 
 
 # ---------------------------------------------------------------- lectura de EA FC Stats
-def descargar(url, intentos=3):
+def descargar(url, intentos=4):
+    """Descarga con reintentos. Si la web responde 429 (demasiadas peticiones) espera y vuelve a probar."""
     ultimo = None
     for n in range(intentos):
         try:
             req = urllib.request.Request(url, headers=HEADERS)
             return urllib.request.urlopen(req, timeout=40).read().decode('utf-8')
+        except urllib.error.HTTPError as e:
+            ultimo = e
+            if e.code == 429:
+                try:
+                    espera = int(e.headers.get('Retry-After', '') or 0)
+                except ValueError:
+                    espera = 0
+                time.sleep(min(max(espera, 20 * (n + 1)), 90))
+            else:
+                time.sleep(2 * (n + 1))
         except Exception as e:  # noqa: BLE001
             ultimo = e
             time.sleep(2 * (n + 1))

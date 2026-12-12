@@ -1,4 +1,6 @@
 import json
+import time
+import urllib.error
 import urllib.request
 from bs4 import BeautifulSoup
 
@@ -25,7 +27,15 @@ def fetch_ranking(url):
     """Devuelve la clasificación o [] si algo no cuadra (así nunca se publican datos a cero)."""
     req = urllib.request.Request(url, headers=HEADERS)
     try:
-        html = urllib.request.urlopen(req, timeout=30).read().decode('utf-8')
+        html = None
+        for n in range(4):   # si la web responde 429 (demasiadas peticiones) se espera y se reintenta
+            try:
+                html = urllib.request.urlopen(req, timeout=30).read().decode('utf-8')
+                break
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or n == 3:
+                    raise
+                time.sleep(min(max(int(e.headers.get('Retry-After', '') or 0), 20 * (n + 1)), 90))
         soup = BeautifulSoup(html, 'html.parser')
         table = soup.find('table')
         if table is None:
@@ -65,6 +75,7 @@ except Exception:
 
 before = json.dumps(data, ensure_ascii=False, sort_keys=True)
 for league, url in URLS.items():
+    time.sleep(3)
     teams = fetch_ranking(url)
     if teams:
         data[league] = teams
