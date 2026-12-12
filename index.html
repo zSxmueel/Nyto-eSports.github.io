@@ -1118,6 +1118,84 @@
         });
     }
 
+    /* CARGA AUTOMÁTICA DE PARTIDOS, ESTADÍSTICAS Y PALMARÉS (datos_nyto.json, lo genera update_datos.py desde EA FC Stats) */
+    // Nombres de EA FC Stats que no coinciden con el nombre de la ficha (todo en minúsculas)
+    const EA_ALIAS = { 'junioor7': 'junior' };
+    const LED_RESULTADO = { V: 'green', E: 'orange', D: 'red', P: 'blue' };
+
+    function matchCardHtml(liga, p) {
+      const led = LED_RESULTADO[p.r] || 'blue';
+      const marcador = p.r === 'P' ? 'VS' : (p.gl + ' - ' + p.gv);
+      return '<div class="match-card-mini" data-date="' + escapeHtml(p.fecha) + '" data-league="' + liga.toUpperCase() + '">' +
+        '<div class="match-date-header"><div class="match-status-row"><span class="match-led led-' + led + '"></span>' +
+        '<span>Jornada ' + p.j + ' • ' + escapeHtml(p.fecha) + '</span></div>' +
+        '<span class="time-soft-red">' + escapeHtml(p.hora) + ' ' + escapeHtml(p.tz) + '</span></div>' +
+        '<div class="match-teams-row"><span class="team-name-text left">' + escapeHtml(p.local) + '</span>' +
+        '<span class="match-score-badge">' + marcador + '</span>' +
+        '<span class="team-name-text right">' + escapeHtml(p.visitante) + '</span></div></div>';
+    }
+
+    function applyAutoData(d) {
+      if (!d || typeof d !== 'object') throw new Error('formato');
+      // 1) Partidos: solo se sustituye una liga si trae datos
+      ['vpcl', 'afj', 'vpg', 'ecl'].forEach(liga => {
+        const lista = d.partidos && d.partidos[liga];
+        const cont = document.getElementById('matches-' + liga);
+        if (!cont || !Array.isArray(lista) || !lista.length) return;
+        cont.innerHTML = lista.map(p => matchCardHtml(liga, p)).join('');
+        translateDom(cont);
+      });
+      // 2) Estadísticas de los jugadores (goles, asistencias, notas por partido y MVPs)
+      if (d.jugadores && typeof d.jugadores === 'object') {
+        const porNombre = {};
+        Object.keys(playersData).forEach(k => { porNombre[String(playersData[k].name).toLowerCase()] = k; });
+        const LIGAS = ['afj', 'vpcl', 'vpg', 'ecl'];
+        Object.keys(d.jugadores).forEach(nombre => {
+          const key = porNombre[nombre] || EA_ALIAS[nombre];
+          const src = d.jugadores[nombre];
+          if (!key || !playersData[key] || !src) return;
+          const pl = playersData[key];
+          pl.goals = {}; pl.assists = {}; pl.ratings = {};
+          LIGAS.forEach(l => {
+            pl.goals[l] = (src.goles && src.goles[l]) || 0;
+            pl.assists[l] = (src.asistencias && src.asistencias[l]) || 0;
+            pl.ratings[l] = (src.notas && src.notas[l]) || [];
+          });
+          pl.mvps = src.mvps || 0;
+        });
+        renderAllStats();
+      }
+      // 3) Palmarés: se añaden los títulos que aún no estén en la página
+      const grid = document.querySelector('#honours .trophy-grid');
+      if (grid && Array.isArray(d.palmares)) {
+        // Se compara por el nombre de la competición y el nº de temporada (la página puede estar traducida)
+        const existentes = Array.from(grid.querySelectorAll('.trophy-card')).map(e => ({ todo: e.textContent, temp: (e.querySelector('.trophy-season') || {}).textContent || '' }));
+        d.palmares.forEach(t => {
+          if (!t || !t.titulo) return;
+          const clave = String(t.titulo).replace(/^Ganadores?\s+de\s+/i, '').trim();
+          const num = (String(t.temporada || '').match(/\d+/) || [''])[0];
+          if (existentes.some(x => x.todo.includes(clave) && (!num || new RegExp('(^|\\D)' + num + '(\\D|$)').test(x.temp)))) return;
+          const div = document.createElement('div');
+          div.className = 'trophy-card';
+          div.innerHTML = '<div class="trophy-icon">🏆</div><div class="trophy-title">' + escapeHtml(t.titulo) + '</div>' +
+            '<div class="trophy-season">' + escapeHtml(t.temporada || '') + '</div>' +
+            '<div class="trophy-detail">' + escapeHtml(t.detalle || '') + '</div>';
+          grid.appendChild(div);
+          translateDom(div);
+        });
+      }
+      updateTodayMatches();
+    }
+
+    function loadAutoData() {
+      fetch('datos_nyto.json', { cache: 'no-store' })
+        .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+        .then(applyAutoData)
+        .catch(err => {
+          console.warn('No se pudo cargar datos_nyto.json, se muestran los partidos y estadísticas incluidos en la página.', err);
+        });
+    }
+
     function escapeHtml(v) {
       return String(v).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
     }
@@ -1436,6 +1514,7 @@
     updateTodayMatches();
     initUniqueVisitCounter();
     loadAutoStandings();
+    loadAutoData();
     initLang();
 
     /* REPRODUCTOR DE HIMNO */

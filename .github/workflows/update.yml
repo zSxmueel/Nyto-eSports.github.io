@@ -25,11 +25,16 @@ jobs:
         run: pip install beautifulsoup4
       - name: Ejecutar Extractor
         run: python update_rankings.py
+      - name: Actualizar partidos, estadísticas y palmarés (EA FC Stats)
+        continue-on-error: true
+        run: python update_datos.py
       - name: Guardar y subir cambios
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          git add clasificaciones.json
-          git commit -m "Auto-update clasificaciones" || exit 0
+          for f in clasificaciones.json datos_nyto.json datos_cache.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          git commit -m "Auto-update clasificaciones y datos de NYTO" || exit 0
           git pull --rebase origin main
           git push
