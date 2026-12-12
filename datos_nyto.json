@@ -1,0 +1,2536 @@
+{
+ "fuente": "https://eafcstats.es/team/76",
+ "partidos": {
+  "vpg": [
+   {
+    "j": 1,
+    "fecha": "26/10",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Coruña eSports",
+    "gl": 3,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 2,
+    "fecha": "26/10",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "Default",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 3,
+    "fecha": "27/10",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "SINGUERLIN CF",
+    "visitante": "NYTO eSports",
+    "gl": 1,
+    "gv": 0,
+    "r": "D"
+   },
+   {
+    "j": 4,
+    "fecha": "27/10",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Red Lock SP",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 5,
+    "fecha": "28/10",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "Returns",
+    "visitante": "NYTO eSports",
+    "gl": 2,
+    "gv": 1,
+    "r": "D"
+   },
+   {
+    "j": 6,
+    "fecha": "28/10",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Principality",
+    "gl": 1,
+    "gv": 1,
+    "r": "E"
+   },
+   {
+    "j": 7,
+    "fecha": "29/10",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "TITANES GAMING",
+    "gl": 5,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 8,
+    "fecha": "29/10",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Kollision",
+    "gl": 4,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 9,
+    "fecha": "02/11",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "Wabi Sabi",
+    "visitante": "NYTO eSports",
+    "gl": 1,
+    "gv": 2,
+    "r": "V"
+   },
+   {
+    "j": 10,
+    "fecha": "02/11",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "XI Esports",
+    "gl": 3,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 11,
+    "fecha": "03/11",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "TEAM SIGNAL",
+    "gl": 1,
+    "gv": 3,
+    "r": "D"
+   },
+   {
+    "j": 12,
+    "fecha": "03/11",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "BULLDOG RETURNS",
+    "visitante": "NYTO eSports",
+    "gl": 2,
+    "gv": 1,
+    "r": "D"
+   },
+   {
+    "j": 13,
+    "fecha": "04/11",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Proeco eSports",
+    "gl": 0,
+    "gv": 4,
+    "r": "D"
+   },
+   {
+    "j": 14,
+    "fecha": "04/11",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "RAPTOR GAMING",
+    "gl": 5,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 15,
+    "fecha": "16/11",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "R10 ESPORTS",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 3,
+    "r": "V"
+   },
+   {
+    "j": 16,
+    "fecha": "16/11",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Legacy Gaming",
+    "gl": 1,
+    "gv": 2,
+    "r": "D"
+   },
+   {
+    "j": 17,
+    "fecha": "17/11",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "LaTribuFC",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 18,
+    "fecha": "17/11",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Coruña eSports",
+    "gl": 0,
+    "gv": 0,
+    "r": "E"
+   },
+   {
+    "j": 19,
+    "fecha": "18/11",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Default",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 20,
+    "fecha": "18/11",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "SINGUERLIN CF",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 21,
+    "fecha": "23/11",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Red Lock SP",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 22,
+    "fecha": "23/11",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "Returns",
+    "visitante": "NYTO eSports",
+    "gl": 1,
+    "gv": 2,
+    "r": "V"
+   },
+   {
+    "j": 23,
+    "fecha": "24/11",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Principality",
+    "gl": 0,
+    "gv": 2,
+    "r": "D"
+   },
+   {
+    "j": 24,
+    "fecha": "24/11",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "TITANES GAMING",
+    "gl": 2,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 25,
+    "fecha": "25/11",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Kollision",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 26,
+    "fecha": "25/11",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "Wabi Sabi",
+    "visitante": "NYTO eSports",
+    "gl": 2,
+    "gv": 2,
+    "r": "E"
+   },
+   {
+    "j": 27,
+    "fecha": "30/11",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "XI Esports",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 28,
+    "fecha": "30/11",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "TEAM SIGNAL",
+    "gl": 3,
+    "gv": 2,
+    "r": "V"
+   },
+   {
+    "j": 29,
+    "fecha": "01/12",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "BULLDOG RETURNS",
+    "visitante": "NYTO eSports",
+    "gl": 2,
+    "gv": 1,
+    "r": "D"
+   },
+   {
+    "j": 30,
+    "fecha": "01/12",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Proeco eSports",
+    "gl": 1,
+    "gv": 2,
+    "r": "D"
+   },
+   {
+    "j": 31,
+    "fecha": "02/12",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "RAPTOR GAMING",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 32,
+    "fecha": "02/12",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "R10 ESPORTS",
+    "visitante": "NYTO eSports",
+    "gl": 1,
+    "gv": 3,
+    "r": "V"
+   },
+   {
+    "j": 33,
+    "fecha": "09/12",
+    "hora": "23:00",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Legacy Gaming",
+    "gl": 1,
+    "gv": 1,
+    "r": "E"
+   },
+   {
+    "j": 34,
+    "fecha": "09/12",
+    "hora": "23:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "LaTribuFC",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   }
+  ],
+  "vpcl": [
+   {
+    "j": 1,
+    "fecha": "19/10",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "Rikisimo Splash",
+    "visitante": "NYTO eSports",
+    "gl": 7,
+    "gv": 3,
+    "r": "D"
+   },
+   {
+    "j": 2,
+    "fecha": "20/10",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Novaskil FC",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 3,
+    "fecha": "21/10",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Futbol Papa FC",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 4,
+    "fecha": "26/10",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "ElBayo",
+    "gl": 0,
+    "gv": 1,
+    "r": "D"
+   },
+   {
+    "j": 5,
+    "fecha": "27/10",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Sinsajo Imperial",
+    "gl": 3,
+    "gv": 2,
+    "r": "V"
+   },
+   {
+    "j": 6,
+    "fecha": "28/10",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "The Furias eSports",
+    "gl": 3,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 7,
+    "fecha": "29/10",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Athletic Vortex",
+    "gl": 5,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 8,
+    "fecha": "02/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Águilas Doradas",
+    "gl": 2,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 9,
+    "fecha": "03/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "TH Original FC",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 10,
+    "fecha": "04/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "ADICTOS CF",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 11,
+    "fecha": "09/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Venus Esports",
+    "gl": 4,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 12,
+    "fecha": "10/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "RCD ROBACOBRE",
+    "gl": 0,
+    "gv": 0,
+    "r": "E"
+   },
+   {
+    "j": 13,
+    "fecha": "11/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Iberican Armour",
+    "gl": 3,
+    "gv": 2,
+    "r": "V"
+   },
+   {
+    "j": 14,
+    "fecha": "16/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Rikisimo Splash",
+    "gl": 0,
+    "gv": 2,
+    "r": "D"
+   },
+   {
+    "j": 15,
+    "fecha": "17/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "Novaskil FC",
+    "visitante": "NYTO eSports",
+    "gl": 2,
+    "gv": 0,
+    "r": "D"
+   },
+   {
+    "j": 16,
+    "fecha": "18/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "Futbol Papa FC",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 17,
+    "fecha": "23/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "ElBayo",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 8,
+    "r": "V"
+   },
+   {
+    "j": 18,
+    "fecha": "24/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "Sinsajo Imperial",
+    "visitante": "NYTO eSports",
+    "gl": 3,
+    "gv": 0,
+    "r": "D"
+   },
+   {
+    "j": 19,
+    "fecha": "25/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "The Furias eSports",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 20,
+    "fecha": "30/11",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "Athletic Vortex",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 21,
+    "fecha": "01/12",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "Águilas Doradas",
+    "visitante": "NYTO eSports",
+    "gl": 1,
+    "gv": 2,
+    "r": "V"
+   },
+   {
+    "j": 22,
+    "fecha": "02/12",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "TH Original FC",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 23,
+    "fecha": "09/12",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "ADICTOS CF",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 5,
+    "r": "V"
+   },
+   {
+    "j": 24,
+    "fecha": "14/12",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "Venus Esports",
+    "visitante": "NYTO eSports",
+    "r": "P"
+   },
+   {
+    "j": 25,
+    "fecha": "15/12",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "RCD ROBACOBRE",
+    "visitante": "NYTO eSports",
+    "r": "P"
+   },
+   {
+    "j": 26,
+    "fecha": "16/12",
+    "hora": "22:20",
+    "tz": "CET",
+    "local": "Iberican Armour",
+    "visitante": "NYTO eSports",
+    "r": "P"
+   }
+  ],
+  "afj": [
+   {
+    "j": 1,
+    "fecha": "19/10",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "Jwalkers eSport",
+    "visitante": "NYTO eSports",
+    "gl": 2,
+    "gv": 3,
+    "r": "V"
+   },
+   {
+    "j": 2,
+    "fecha": "20/10",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Molino eSports",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 3,
+    "fecha": "21/10",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "Proeco eSports",
+    "visitante": "NYTO eSports",
+    "gl": 1,
+    "gv": 1,
+    "r": "E"
+   },
+   {
+    "j": 4,
+    "fecha": "26/10",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Veridian eClub",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 5,
+    "fecha": "27/10",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Santamaría FC",
+    "gl": 0,
+    "gv": 0,
+    "r": "E"
+   },
+   {
+    "j": 6,
+    "fecha": "28/10",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "XI Esports",
+    "visitante": "NYTO eSports",
+    "gl": 1,
+    "gv": 2,
+    "r": "V"
+   },
+   {
+    "j": 7,
+    "fecha": "02/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Blessed club",
+    "gl": 5,
+    "gv": 2,
+    "r": "V"
+   },
+   {
+    "j": 8,
+    "fecha": "03/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "Guanchester City",
+    "visitante": "NYTO eSports",
+    "gl": 1,
+    "gv": 3,
+    "r": "V"
+   },
+   {
+    "j": 9,
+    "fecha": "04/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Wabi Sabi",
+    "gl": 3,
+    "gv": 3,
+    "r": "E"
+   },
+   {
+    "j": 10,
+    "fecha": "09/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "MSFS eSports",
+    "gl": 2,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 11,
+    "fecha": "10/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "Aurum Gold",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 3,
+    "r": "V"
+   },
+   {
+    "j": 12,
+    "fecha": "11/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Jwalkers eSport",
+    "gl": 3,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 13,
+    "fecha": "16/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "Molino eSports",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 14,
+    "fecha": "17/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Proeco eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "D"
+   },
+   {
+    "j": 15,
+    "fecha": "18/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "Veridian eClub",
+    "visitante": "NYTO eSports",
+    "gl": 2,
+    "gv": 3,
+    "r": "V"
+   },
+   {
+    "j": 16,
+    "fecha": "23/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "Santamaría FC",
+    "visitante": "NYTO eSports",
+    "gl": 1,
+    "gv": 2,
+    "r": "V"
+   },
+   {
+    "j": 17,
+    "fecha": "24/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "XI Esports",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 18,
+    "fecha": "25/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "Blessed club",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 19,
+    "fecha": "30/11",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Guanchester City",
+    "gl": 1,
+    "gv": 1,
+    "r": "E"
+   },
+   {
+    "j": 20,
+    "fecha": "01/12",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "Wabi Sabi",
+    "visitante": "NYTO eSports",
+    "gl": 3,
+    "gv": 3,
+    "r": "E"
+   },
+   {
+    "j": 21,
+    "fecha": "02/12",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Aurum Gold",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 22,
+    "fecha": "03/12",
+    "hora": "22:40",
+    "tz": "CET",
+    "local": "MSFS eSports",
+    "visitante": "NYTO eSports",
+    "gl": 1,
+    "gv": 0,
+    "r": "D"
+   }
+  ],
+  "ecl": [
+   {
+    "j": 1,
+    "fecha": "19/10",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "RB United 24",
+    "gl": 4,
+    "gv": 2,
+    "r": "V"
+   },
+   {
+    "j": 2,
+    "fecha": "20/10",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "Iberican Armour",
+    "visitante": "NYTO eSports",
+    "gl": 2,
+    "gv": 0,
+    "r": "D"
+   },
+   {
+    "j": 3,
+    "fecha": "21/10",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "Coruña eSports",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 0,
+    "r": "E"
+   },
+   {
+    "j": 4,
+    "fecha": "26/10",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "Zryn eSports",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 5,
+    "fecha": "27/10",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "FC Tiempo Extra",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 2,
+    "r": "V"
+   },
+   {
+    "j": 6,
+    "fecha": "28/10",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "Rikisimo Splash",
+    "visitante": "NYTO eSports",
+    "gl": 2,
+    "gv": 5,
+    "r": "V"
+   },
+   {
+    "j": 7,
+    "fecha": "29/10",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "Black Owls FC",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 4,
+    "r": "V"
+   },
+   {
+    "j": 8,
+    "fecha": "02/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "DreamTeam CPG",
+    "gl": 2,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 9,
+    "fecha": "03/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "BlackDr4gons",
+    "gl": 0,
+    "gv": 0,
+    "r": "E"
+   },
+   {
+    "j": 10,
+    "fecha": "04/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Veridian eClub",
+    "gl": 7,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 11,
+    "fecha": "09/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Spartans Elevens",
+    "gl": 5,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 12,
+    "fecha": "10/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "RB United 24",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 4,
+    "r": "V"
+   },
+   {
+    "j": 13,
+    "fecha": "11/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Iberican Armour",
+    "gl": 2,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 14,
+    "fecha": "16/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Coruña eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "D"
+   },
+   {
+    "j": 15,
+    "fecha": "17/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Zryn eSports",
+    "gl": 3,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 16,
+    "fecha": "18/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "FC Tiempo Extra",
+    "gl": 4,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 17,
+    "fecha": "23/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Rikisimo Splash",
+    "gl": 4,
+    "gv": 1,
+    "r": "V"
+   },
+   {
+    "j": 18,
+    "fecha": "24/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "NYTO eSports",
+    "visitante": "Black Owls FC",
+    "gl": 1,
+    "gv": 0,
+    "r": "V"
+   },
+   {
+    "j": 19,
+    "fecha": "25/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "DreamTeam CPG",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 4,
+    "r": "V"
+   },
+   {
+    "j": 20,
+    "fecha": "30/11",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "BlackDr4gons",
+    "visitante": "NYTO eSports",
+    "gl": 2,
+    "gv": 2,
+    "r": "E"
+   },
+   {
+    "j": 21,
+    "fecha": "01/12",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "Veridian eClub",
+    "visitante": "NYTO eSports",
+    "gl": 1,
+    "gv": 1,
+    "r": "E"
+   },
+   {
+    "j": 22,
+    "fecha": "02/12",
+    "hora": "23:40",
+    "tz": "CET",
+    "local": "Spartans Elevens",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
+    "r": "V"
+   }
+  ]
+ },
+ "jugadores": {
+  "elpanditaa": {
+   "nombre": "ELPANDITAA",
+   "goles": {
+    "vpg": 3,
+    "vpcl": 2,
+    "afj": 3,
+    "ecl": 4
+   },
+   "asistencias": {
+    "vpg": 4,
+    "vpcl": 5,
+    "afj": 3,
+    "ecl": 4
+   },
+   "notas": {
+    "vpg": [
+     6.4,
+     8.7,
+     6.8,
+     6.6,
+     7.8,
+     8.4,
+     6.8,
+     5.9,
+     7.2,
+     7.5,
+     6.8,
+     7.2,
+     8.8,
+     6.5,
+     8.6,
+     7.6,
+     6.3,
+     6.7,
+     6.2,
+     6.6,
+     6.9,
+     6.4,
+     7.0,
+     6.4,
+     8.5,
+     6.6
+    ],
+    "vpcl": [
+     6.3,
+     7.5,
+     7.5,
+     6.6,
+     8.1,
+     9.3,
+     7.2,
+     7.7,
+     6.4,
+     6.8,
+     6.3,
+     7.5,
+     7.2,
+     7.6
+    ],
+    "afj": [
+     8.1,
+     7.2,
+     7.4,
+     7.0,
+     6.7,
+     7.9,
+     8.1,
+     7.4,
+     6.6,
+     7.7,
+     8.0,
+     7.0,
+     6.0,
+     6.9,
+     7.0,
+     6.9,
+     7.2,
+     6.2,
+     6.5
+    ],
+    "ecl": [
+     9.7,
+     7.3,
+     6.9,
+     7.0,
+     7.6,
+     7.4,
+     7.7,
+     7.3,
+     8.3,
+     6.9,
+     7.3,
+     6.9,
+     7.2,
+     7.8,
+     7.5,
+     7.6,
+     7.2,
+     6.8,
+     6.7
+    ]
+   },
+   "mvps": 6
+  },
+  "nytoilcapitano": {
+   "nombre": "Nytoilcapitano",
+   "goles": {
+    "vpg": 3,
+    "vpcl": 4,
+    "afj": 3,
+    "ecl": 4
+   },
+   "asistencias": {
+    "vpg": 3,
+    "vpcl": 2,
+    "afj": 1,
+    "ecl": 2
+   },
+   "notas": {
+    "vpg": [
+     7.8,
+     7.3,
+     7.5,
+     7.3,
+     8.2,
+     7.0,
+     7.5,
+     7.3,
+     6.1,
+     6.8,
+     7.5,
+     7.6,
+     7.7,
+     8.2,
+     6.9,
+     7.9,
+     7.2,
+     8.6,
+     9.1,
+     7.5,
+     8.0,
+     7.6,
+     6.9,
+     7.6,
+     7.7,
+     9.3,
+     8.1
+    ],
+    "vpcl": [
+     7.1,
+     7.2,
+     7.8,
+     7.6,
+     7.3,
+     8.1,
+     7.6,
+     7.5,
+     7.5,
+     8.3,
+     6.8,
+     7.4,
+     8.0,
+     7.1,
+     8.1
+    ],
+    "afj": [
+     8.8,
+     6.9,
+     6.9,
+     7.3,
+     7.6,
+     7.3,
+     7.3,
+     7.6,
+     7.3,
+     7.3,
+     7.2,
+     7.6,
+     7.2,
+     8.9,
+     7.6,
+     7.1,
+     7.8,
+     7.2,
+     7.4
+    ],
+    "ecl": [
+     8.4,
+     7.0,
+     7.6,
+     7.5,
+     8.6,
+     7.4,
+     7.8,
+     7.5,
+     7.5,
+     6.9,
+     7.0,
+     7.1,
+     7.8,
+     7.1,
+     7.4,
+     6.9,
+     7.6,
+     8.0,
+     7.9,
+     6.8
+    ]
+   },
+   "mvps": 11
+  },
+  "chr21a": {
+   "nombre": "chr21a",
+   "goles": {
+    "vpg": 1,
+    "vpcl": 0,
+    "afj": 3,
+    "ecl": 3
+   },
+   "asistencias": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "notas": {
+    "vpg": [
+     7.1,
+     7.4,
+     6.5,
+     7.8,
+     6.7,
+     6.8,
+     6.9,
+     8.7,
+     7.4,
+     6.9,
+     6.8,
+     7.8,
+     7.1,
+     7.6,
+     8.2,
+     7.3
+    ],
+    "vpcl": [
+     7.2,
+     6.5,
+     7.1,
+     7.4,
+     6.5,
+     7.5,
+     7.6,
+     7.6,
+     6.9
+    ],
+    "afj": [
+     6.9,
+     6.7,
+     7.1,
+     6.8,
+     8.0,
+     7.7,
+     8.1,
+     7.5,
+     6.9,
+     7.4,
+     7.5,
+     7.1,
+     7.4
+    ],
+    "ecl": [
+     7.4,
+     6.5,
+     7.9,
+     7.0,
+     9.0,
+     7.0,
+     7.0,
+     7.4,
+     7.9,
+     7.2,
+     6.9,
+     7.8
+    ]
+   },
+   "mvps": 4
+  },
+  "diegogarciac_10": {
+   "nombre": "DiegoGarciaC_10",
+   "goles": {
+    "vpg": 1,
+    "vpcl": 0,
+    "afj": 2,
+    "ecl": 1
+   },
+   "asistencias": {
+    "vpg": 1,
+    "vpcl": 1,
+    "afj": 2,
+    "ecl": 0
+   },
+   "notas": {
+    "vpg": [
+     7.3,
+     6.1,
+     7.9,
+     6.6,
+     7.1,
+     6.7,
+     7.0,
+     7.1,
+     8.0,
+     6.8,
+     6.8,
+     7.2,
+     7.6,
+     6.8,
+     7.3,
+     7.0,
+     6.7,
+     6.9
+    ],
+    "vpcl": [
+     7.4,
+     7.5,
+     7.0,
+     6.8,
+     7.0,
+     7.3,
+     7.2,
+     7.9,
+     8.7,
+     7.3,
+     7.5
+    ],
+    "afj": [
+     7.5,
+     7.4,
+     9.0,
+     6.8,
+     7.6,
+     7.1,
+     7.1,
+     7.6,
+     7.7,
+     8.2,
+     7.0,
+     6.8,
+     6.9
+    ],
+    "ecl": [
+     7.0,
+     7.1,
+     8.1,
+     7.3,
+     7.4,
+     8.0,
+     6.8,
+     7.0,
+     6.5,
+     6.6,
+     7.5,
+     6.7,
+     7.7,
+     3.0
+    ]
+   },
+   "mvps": 2
+  },
+  "cerealsquash664": {
+   "nombre": "CerealSquash664",
+   "goles": {
+    "vpg": 15,
+    "vpcl": 10,
+    "afj": 9,
+    "ecl": 14
+   },
+   "asistencias": {
+    "vpg": 12,
+    "vpcl": 5,
+    "afj": 5,
+    "ecl": 8
+   },
+   "notas": {
+    "vpg": [
+     6.3,
+     6.9,
+     5.9,
+     7.2,
+     7.1,
+     7.6,
+     8.4,
+     8.4,
+     8.7,
+     6.8,
+     6.8,
+     6.4,
+     6.4,
+     8.0,
+     6.0,
+     7.0,
+     5.5,
+     8.2,
+     7.0,
+     6.7,
+     6.1,
+     6.8,
+     8.0,
+     7.9,
+     6.3,
+     6.9,
+     7.6,
+     7.2
+    ],
+    "vpcl": [
+     6.1,
+     6.2,
+     7.6,
+     7.2,
+     7.1,
+     7.2,
+     7.1,
+     7.4,
+     5.9,
+     6.9,
+     6.1,
+     5.9,
+     10.0,
+     7.1,
+     7.6
+    ],
+    "afj": [
+     8.1,
+     7.2,
+     7.4,
+     6.1,
+     5.6,
+     7.2,
+     6.5,
+     6.3,
+     5.6,
+     6.2,
+     8.4,
+     5.6,
+     7.8,
+     7.2,
+     6.1,
+     6.2,
+     7.8,
+     7.2,
+     5.8
+    ],
+    "ecl": [
+     7.5,
+     5.5,
+     7.0,
+     6.0,
+     7.6,
+     8.6,
+     8.1,
+     6.1,
+     9.7,
+     8.7,
+     6.8,
+     6.4,
+     6.2,
+     8.8,
+     7.2,
+     7.2,
+     5.9,
+     7.5,
+     7.4,
+     7.2
+    ]
+   },
+   "mvps": 5
+  },
+  "clykzi60hz": {
+   "nombre": "Clykzi60hz",
+   "goles": {
+    "vpg": 1,
+    "vpcl": 2,
+    "afj": 1,
+    "ecl": 0
+   },
+   "asistencias": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 2
+   },
+   "notas": {
+    "vpg": [
+     7.5,
+     7.6,
+     7.4,
+     8.9,
+     7.3,
+     7.7,
+     7.1,
+     6.7,
+     7.6,
+     6.9,
+     6.8,
+     8.4,
+     7.8,
+     7.8,
+     7.8,
+     6.7,
+     8.8,
+     7.3,
+     7.7,
+     7.9
+    ],
+    "vpcl": [
+     7.7,
+     7.7,
+     7.1,
+     10.0,
+     7.4,
+     7.4,
+     6.8,
+     6.7,
+     7.1,
+     6.6,
+     7.0
+    ],
+    "afj": [
+     7.9,
+     7.8,
+     8.6,
+     7.2,
+     8.3,
+     7.6,
+     7.6,
+     7.7,
+     6.7,
+     6.4,
+     7.1,
+     7.7,
+     8.1,
+     7.8,
+     7.0,
+     7.8,
+     7.1
+    ],
+    "ecl": [
+     7.8,
+     7.2,
+     7.7,
+     7.9,
+     7.5,
+     7.2,
+     7.4,
+     8.9,
+     8.0,
+     7.4,
+     7.7,
+     7.3,
+     7.7,
+     7.4,
+     8.9,
+     6.9,
+     8.3
+    ]
+   },
+   "mvps": 9
+  },
+  "rossetee_23": {
+   "nombre": "ROSSETEE_23",
+   "goles": {
+    "vpg": 1,
+    "vpcl": 1,
+    "afj": 0,
+    "ecl": 1
+   },
+   "asistencias": {
+    "vpg": 2,
+    "vpcl": 5,
+    "afj": 4,
+    "ecl": 9
+   },
+   "notas": {
+    "vpg": [
+     7.2,
+     7.8,
+     7.7,
+     7.5,
+     7.2,
+     8.8,
+     8.8,
+     7.7,
+     7.7,
+     7.9,
+     8.6,
+     7.8,
+     8.5,
+     7.1,
+     7.4,
+     6.9,
+     7.4,
+     7.5,
+     7.8,
+     7.0
+    ],
+    "vpcl": [
+     7.6,
+     7.4,
+     7.6,
+     8.2,
+     8.3,
+     7.6,
+     7.5,
+     6.9,
+     8.2,
+     7.5,
+     9.5,
+     7.5
+    ],
+    "afj": [
+     7.5,
+     8.3,
+     7.7,
+     7.3,
+     7.2,
+     10.0,
+     7.6,
+     7.7,
+     8.1,
+     7.2,
+     3.0,
+     7.4,
+     8.6,
+     7.9
+    ],
+    "ecl": [
+     9.3,
+     8.1,
+     6.8,
+     7.9,
+     7.2,
+     7.7,
+     8.3,
+     9.8,
+     7.5,
+     8.5,
+     7.9,
+     6.9,
+     8.5,
+     8.4,
+     8.4,
+     3.0
+    ]
+   },
+   "mvps": 13
+  },
+  "m4riiette": {
+   "nombre": "m4riiette",
+   "goles": {
+    "vpg": 0,
+    "vpcl": 1,
+    "afj": 1,
+    "ecl": 3
+   },
+   "asistencias": {
+    "vpg": 3,
+    "vpcl": 2,
+    "afj": 0,
+    "ecl": 1
+   },
+   "notas": {
+    "vpg": [
+     6.8,
+     6.9,
+     7.3,
+     7.1,
+     7.9,
+     6.2,
+     6.1,
+     6.4,
+     7.8,
+     7.0,
+     6.3
+    ],
+    "vpcl": [
+     6.8,
+     6.7,
+     6.6,
+     7.6,
+     7.8,
+     7.4,
+     7.6,
+     6.2,
+     6.2,
+     6.7
+    ],
+    "afj": [
+     6.3,
+     7.8,
+     7.2,
+     7.1,
+     6.2,
+     7.3,
+     6.5,
+     8.0
+    ],
+    "ecl": [
+     7.2,
+     7.5,
+     7.6,
+     6.5,
+     9.0,
+     7.5,
+     6.8,
+     6.8,
+     7.9,
+     7.1
+    ]
+   },
+   "mvps": 1
+  },
+  "zsxmueeel-": {
+   "nombre": "zSxmueeel-",
+   "goles": {
+    "vpg": 1,
+    "vpcl": 1,
+    "afj": 1,
+    "ecl": 2
+   },
+   "asistencias": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 4,
+    "ecl": 0
+   },
+   "notas": {
+    "vpg": [
+     7.4,
+     7.9,
+     7.1,
+     7.1,
+     3.0,
+     7.1,
+     7.2,
+     7.6,
+     6.7,
+     3.0,
+     7.8,
+     7.1,
+     7.8,
+     7.2,
+     7.2,
+     7.2,
+     7.2,
+     7.2,
+     7.6,
+     7.2,
+     8.7,
+     7.7,
+     7.7,
+     8.1
+    ],
+    "vpcl": [
+     7.8,
+     8.1,
+     7.1,
+     7.5,
+     7.5,
+     7.3,
+     7.7,
+     7.3,
+     6.3,
+     7.1,
+     7.3,
+     7.7,
+     7.0,
+     7.5
+    ],
+    "afj": [
+     6.9,
+     7.3,
+     7.7,
+     7.1,
+     7.6,
+     7.8,
+     7.5,
+     7.7,
+     8.3,
+     7.7,
+     7.2,
+     7.8,
+     7.2,
+     7.8,
+     8.5,
+     7.3
+    ],
+    "ecl": [
+     9.8,
+     7.4,
+     7.6,
+     8.0,
+     7.3,
+     6.4,
+     6.7,
+     8.2,
+     6.6,
+     7.4,
+     7.4,
+     7.8,
+     6.9,
+     8.5,
+     7.3,
+     8.1
+    ]
+   },
+   "mvps": 7
+  },
+  "cadizceuta": {
+   "nombre": "cadizceuta",
+   "goles": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "asistencias": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "notas": {
+    "vpg": [
+     6.8,
+     5.9,
+     6.9,
+     5.4,
+     6.4,
+     7.1,
+     7.2,
+     6.4,
+     7.8,
+     4.0,
+     7.0,
+     6.8,
+     4.5
+    ],
+    "vpcl": [
+     8.2,
+     7.4,
+     7.0,
+     6.0,
+     6.1,
+     7.3,
+     6.1,
+     4.4
+    ],
+    "afj": [
+     6.3,
+     7.0,
+     7.0,
+     6.8,
+     6.1,
+     6.8,
+     5.3
+    ],
+    "ecl": [
+     4.0,
+     6.9,
+     6.8,
+     6.7,
+     6.9,
+     5.5,
+     6.3,
+     7.0,
+     4.7
+    ]
+   },
+   "mvps": 1
+  },
+  "junioor7": {
+   "nombre": "juniOor7",
+   "goles": {
+    "vpg": 0,
+    "vpcl": 1,
+    "afj": 0,
+    "ecl": 1
+   },
+   "asistencias": {
+    "vpg": 0,
+    "vpcl": 1,
+    "afj": 1,
+    "ecl": 0
+   },
+   "notas": {
+    "vpg": [
+     6.5,
+     7.5,
+     7.1
+    ],
+    "vpcl": [
+     6.6,
+     6.4,
+     7.3,
+     6.7
+    ],
+    "afj": [
+     6.9,
+     5.9,
+     6.1,
+     6.5
+    ],
+    "ecl": [
+     6.0,
+     6.5,
+     6.0,
+     7.5,
+     7.3
+    ]
+   },
+   "mvps": 0
+  },
+  "whaleskillers": {
+   "nombre": "whaleskillers",
+   "goles": {
+    "vpg": 1,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "asistencias": {
+    "vpg": 0,
+    "vpcl": 2,
+    "afj": 0,
+    "ecl": 1
+   },
+   "notas": {
+    "vpg": [
+     3.0,
+     6.2,
+     6.3,
+     8.6,
+     7.3,
+     8.1,
+     8.1,
+     7.4,
+     6.6,
+     6.9,
+     7.3,
+     6.7,
+     6.8,
+     6.6
+    ],
+    "vpcl": [
+     6.9,
+     8.4,
+     6.7,
+     6.9,
+     6.8,
+     6.9,
+     6.1
+    ],
+    "afj": [
+     7.3,
+     6.1,
+     6.6,
+     7.7,
+     8.2,
+     7.5,
+     7.4,
+     6.9,
+     6.9
+    ],
+    "ecl": [
+     6.8,
+     6.9,
+     6.6,
+     6.8,
+     7.2,
+     8.2,
+     7.0,
+     8.0,
+     7.3,
+     7.4
+    ]
+   },
+   "mvps": 4
+  },
+  "agrafeee-": {
+   "nombre": "Agrafeee-",
+   "goles": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "asistencias": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "notas": {
+    "vpg": [
+     6.8,
+     7.4,
+     6.2,
+     5.7,
+     6.6,
+     6.3,
+     6.6,
+     7.1,
+     7.0,
+     7.1,
+     5.5,
+     6.9,
+     6.1,
+     5.6,
+     5.5,
+     5.1,
+     5.6,
+     5.1,
+     6.1
+    ],
+    "vpcl": [
+     7.2,
+     6.2,
+     7.2,
+     7.0,
+     5.9,
+     4.9,
+     5.3
+    ],
+    "afj": [
+     5.9,
+     5.2,
+     4.9,
+     7.3,
+     6.6,
+     4.7,
+     5.8,
+     5.4,
+     6.2,
+     5.4,
+     4.0,
+     6.2,
+     5.4
+    ],
+    "ecl": [
+     5.5,
+     7.5,
+     6.8,
+     5.6,
+     6.4,
+     7.2,
+     7.1,
+     6.4,
+     6.9,
+     7.4,
+     6.7,
+     6.6,
+     6.2,
+     5.6
+    ]
+   },
+   "mvps": 0
+  },
+  "zxabieer-": {
+   "nombre": "zXabieer-",
+   "goles": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "asistencias": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "notas": {
+    "vpg": [
+     7.5,
+     7.8,
+     7.0,
+     6.8,
+     5.8,
+     7.2,
+     8.0,
+     7.2
+    ],
+    "vpcl": [
+     9.2,
+     7.1,
+     7.5,
+     6.5
+    ],
+    "afj": [
+     7.4,
+     7.1,
+     7.9,
+     7.4,
+     6.8
+    ],
+    "ecl": [
+     7.7,
+     6.7,
+     7.8,
+     7.1,
+     7.8
+    ]
+   },
+   "mvps": 5
+  },
+  "monkey_d_gameer": {
+   "nombre": "Monkey_D_gameer",
+   "goles": {
+    "vpg": 2,
+    "vpcl": 0,
+    "afj": 1,
+    "ecl": 1
+   },
+   "asistencias": {
+    "vpg": 1,
+    "vpcl": 2,
+    "afj": 1,
+    "ecl": 3
+   },
+   "notas": {
+    "vpg": [
+     6.6,
+     6.7,
+     6.9,
+     7.1,
+     9.1,
+     7.3,
+     6.4,
+     7.5,
+     7.6,
+     7.5,
+     7.1,
+     7.6
+    ],
+    "vpcl": [
+     7.5,
+     7.4,
+     8.2,
+     8.2,
+     8.0,
+     7.5
+    ],
+    "afj": [
+     7.9,
+     6.7,
+     6.9,
+     7.0,
+     8.3,
+     6.5,
+     7.4
+    ],
+    "ecl": [
+     8.1,
+     6.4,
+     7.8,
+     9.1,
+     8.1,
+     6.9,
+     6.9,
+     7.6
+    ]
+   },
+   "mvps": 0
+  },
+  "jimmi_baek": {
+   "nombre": "Jimmi_Baek",
+   "goles": {
+    "vpg": 18,
+    "vpcl": 14,
+    "afj": 7,
+    "ecl": 17
+   },
+   "asistencias": {
+    "vpg": 4,
+    "vpcl": 1,
+    "afj": 2,
+    "ecl": 3
+   },
+   "notas": {
+    "vpg": [
+     6.6,
+     7.1,
+     5.8,
+     6.2,
+     9.1,
+     9.1,
+     6.8,
+     7.7,
+     6.1,
+     7.2,
+     6.5,
+     9.0,
+     7.5,
+     6.1,
+     6.9,
+     6.3,
+     7.5,
+     5.7,
+     6.3,
+     5.9,
+     7.1,
+     6.4,
+     8.5,
+     7.2,
+     6.2,
+     7.1,
+     5.9
+    ],
+    "vpcl": [
+     7.8,
+     8.3,
+     6.9,
+     7.2,
+     7.5,
+     6.0,
+     7.2,
+     5.7,
+     6.0,
+     10.0,
+     7.4,
+     9.7
+    ],
+    "afj": [
+     5.7,
+     7.7,
+     8.1,
+     6.9,
+     7.2,
+     6.3,
+     7.3,
+     7.0,
+     6.0,
+     8.3,
+     6.4,
+     6.6,
+     5.7,
+     7.9,
+     7.2,
+     5.7
+    ],
+    "ecl": [
+     6.4,
+     10.0,
+     7.4,
+     6.3,
+     8.4,
+     9.0,
+     9.4,
+     6.9,
+     5.7,
+     5.6,
+     8.0,
+     7.0,
+     6.1,
+     8.1,
+     7.0,
+     6.6
+    ]
+   },
+   "mvps": 12
+  },
+  "djrioam": {
+   "nombre": "djrioam",
+   "goles": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "asistencias": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "notas": {
+    "vpg": [
+     7.5
+    ]
+   },
+   "mvps": 0
+  },
+  "xcabellobf": {
+   "nombre": "xCabelloBF",
+   "goles": {
+    "vpg": 0,
+    "vpcl": 1,
+    "afj": 0,
+    "ecl": 2
+   },
+   "asistencias": {
+    "vpg": 1,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "notas": {
+    "vpg": [
+     6.8,
+     6.9,
+     6.4,
+     6.9,
+     6.1,
+     6.4,
+     6.1,
+     7.2,
+     7.1
+    ],
+    "vpcl": [
+     7.2,
+     6.2,
+     7.4
+    ],
+    "afj": [
+     6.1,
+     7.3,
+     6.7,
+     6.7,
+     6.8
+    ],
+    "ecl": [
+     6.6,
+     7.9,
+     8.6,
+     7.4,
+     6.7,
+     7.5
+    ]
+   },
+   "mvps": 0
+  },
+  "patas_saladas0": {
+   "nombre": "patas_saladas0",
+   "goles": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "asistencias": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 1,
+    "ecl": 3
+   },
+   "notas": {
+    "vpg": [
+     7.2,
+     6.9,
+     6.8,
+     8.5,
+     7.3
+    ],
+    "vpcl": [
+     6.8,
+     6.8
+    ],
+    "afj": [
+     7.2,
+     7.4,
+     6.8,
+     6.7
+    ],
+    "ecl": [
+     7.7,
+     9.4,
+     6.9
+    ]
+   },
+   "mvps": 2
+  }
+ },
+ "palmares": [],
+ "actualizado": "12/12/2026 10:47"
+}
