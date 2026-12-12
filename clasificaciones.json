@@ -1,27 +1,467 @@
-name: Actualizar Clasificaciones eSports
-
-on:
-  schedule:
-    - cron: '0 1,12 * * *'
-  workflow_dispatch:
-
-jobs:
-  update-data:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v3
-      - name: Configurar Python
-        uses: actions/setup-python@v4
-        with:
-          python-version: '3.x'
-      - name: Instalar dependencias
-        run: pip install beautifulsoup4
-      - name: Ejecutar Extractor
-        run: python update_rankings.py
-      - name: Guardar y subir cambios
-        run: |
-          git config --global user.name 'github-actions[bot]'
-          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          git add clasificaciones.json
-          git commit -m "Auto-update clasificaciones" || exit 0
-          git push
+{
+ "actualizado": "10/12/2026 · VPCL hasta el 09/12 (resto hasta el 03/12, VPG hasta el 01/12)",
+ "vpcl": [
+  {
+   "pos": 1,
+   "name": "Rikisimo Splash",
+   "pj": 25,
+   "dg": 34,
+   "pts": 66,
+   "isNyto": false
+  },
+  {
+   "pos": 2,
+   "name": "RCD ROBACOBRE",
+   "pj": 23,
+   "dg": 38,
+   "pts": 60,
+   "isNyto": false
+  },
+  {
+   "pos": 3,
+   "name": "NYTO eSports",
+   "pj": 23,
+   "dg": 25,
+   "pts": 52,
+   "isNyto": true
+  },
+  {
+   "pos": 4,
+   "name": "Novaskil FC",
+   "pj": 23,
+   "dg": 13,
+   "pts": 51,
+   "isNyto": false
+  },
+  {
+   "pos": 5,
+   "name": "Sinsajo Imperial",
+   "pj": 26,
+   "dg": 15,
+   "pts": 48,
+   "isNyto": false
+  },
+  {
+   "pos": 6,
+   "name": "ADICTOS CF",
+   "pj": 25,
+   "dg": -4,
+   "pts": 43,
+   "isNyto": false
+  },
+  {
+   "pos": 7,
+   "name": "Venus Esports",
+   "pj": 24,
+   "dg": 4,
+   "pts": 39,
+   "isNyto": false
+  },
+  {
+   "pos": 8,
+   "name": "ElBayo",
+   "pj": 26,
+   "dg": -24,
+   "pts": 35,
+   "isNyto": false
+  },
+  {
+   "pos": 9,
+   "name": "Iberican Armour",
+   "pj": 23,
+   "dg": -10,
+   "pts": 30,
+   "isNyto": false
+  },
+  {
+   "pos": 10,
+   "name": "Futbol Papa FC",
+   "pj": 26,
+   "dg": -3,
+   "pts": 29,
+   "isNyto": false
+  },
+  {
+   "pos": 11,
+   "name": "Athletic Vortex",
+   "pj": 26,
+   "dg": -16,
+   "pts": 23,
+   "isNyto": false
+  },
+  {
+   "pos": 12,
+   "name": "TH Original FC",
+   "pj": 26,
+   "dg": -25,
+   "pts": 16,
+   "isNyto": false
+  },
+  {
+   "pos": 13,
+   "name": "The Furias eSports",
+   "pj": 23,
+   "dg": -16,
+   "pts": 14,
+   "isNyto": false
+  },
+  {
+   "pos": 14,
+   "name": "Prime Kronos",
+   "pj": 5,
+   "dg": -7,
+   "pts": 2,
+   "isNyto": false
+  },
+  {
+   "pos": 15,
+   "name": "Águilas Doradas",
+   "pj": 26,
+   "dg": -24,
+   "pts": 2,
+   "isNyto": false
+  }
+ ],
+ "afj": [
+  {
+   "pos": 1,
+   "name": "NYTO eSports",
+   "pj": 22,
+   "dg": 19,
+   "pts": 50,
+   "isNyto": true
+  },
+  {
+   "pos": 2,
+   "name": "Wabi sabi",
+   "pj": 22,
+   "dg": 22,
+   "pts": 48,
+   "isNyto": false
+  },
+  {
+   "pos": 3,
+   "name": "Santamaría FC",
+   "pj": 22,
+   "dg": 18,
+   "pts": 46,
+   "isNyto": false
+  },
+  {
+   "pos": 4,
+   "name": "Jwalkers eSport",
+   "pj": 22,
+   "dg": 11,
+   "pts": 45,
+   "isNyto": false
+  },
+  {
+   "pos": 5,
+   "name": "Proeco eSports",
+   "pj": 22,
+   "dg": 4,
+   "pts": 40,
+   "isNyto": false
+  },
+  {
+   "pos": 6,
+   "name": "MSFS eSports",
+   "pj": 22,
+   "dg": 4,
+   "pts": 38,
+   "isNyto": false
+  },
+  {
+   "pos": 7,
+   "name": "Guanchester City",
+   "pj": 22,
+   "dg": -4,
+   "pts": 31,
+   "isNyto": false
+  },
+  {
+   "pos": 8,
+   "name": "Veridian eClub",
+   "pj": 22,
+   "dg": -2,
+   "pts": 26,
+   "isNyto": false
+  },
+  {
+   "pos": 9,
+   "name": "Aurum Gold",
+   "pj": 22,
+   "dg": -13,
+   "pts": 20,
+   "isNyto": false
+  },
+  {
+   "pos": 10,
+   "name": "XI Esports",
+   "pj": 22,
+   "dg": -11,
+   "pts": 18,
+   "isNyto": false
+  },
+  {
+   "pos": 11,
+   "name": "Blessed club",
+   "pj": 22,
+   "dg": -23,
+   "pts": 15,
+   "isNyto": false
+  },
+  {
+   "pos": 12,
+   "name": "Molino eSports",
+   "pj": 22,
+   "dg": -25,
+   "pts": 0,
+   "isNyto": false
+  }
+ ],
+ "vpg": [
+  {
+   "pos": 1,
+   "name": "BULLDOG RETURNS",
+   "pj": 31,
+   "dg": 51,
+   "pts": 76,
+   "isNyto": false
+  },
+  {
+   "pos": 2,
+   "name": "Proeco eSports",
+   "pj": 31,
+   "dg": 28,
+   "pts": 72,
+   "isNyto": false
+  },
+  {
+   "pos": 3,
+   "name": "TEAM SIGNAL",
+   "pj": 32,
+   "dg": 38,
+   "pts": 68,
+   "isNyto": false
+  },
+  {
+   "pos": 4,
+   "name": "Legacy Gaming",
+   "pj": 30,
+   "dg": 34,
+   "pts": 63,
+   "isNyto": false
+  },
+  {
+   "pos": 5,
+   "name": "Wabi sabi",
+   "pj": 31,
+   "dg": 20,
+   "pts": 59,
+   "isNyto": false
+  },
+  {
+   "pos": 6,
+   "name": "NYTO eSports",
+   "pj": 30,
+   "dg": 25,
+   "pts": 57,
+   "isNyto": true
+  },
+  {
+   "pos": 7,
+   "name": "Red Lock SP",
+   "pj": 31,
+   "dg": 21,
+   "pts": 54,
+   "isNyto": false
+  },
+  {
+   "pos": 8,
+   "name": "Principality",
+   "pj": 30,
+   "dg": 17,
+   "pts": 51,
+   "isNyto": false
+  },
+  {
+   "pos": 9,
+   "name": "Kollision",
+   "pj": 29,
+   "dg": 10,
+   "pts": 45,
+   "isNyto": false
+  },
+  {
+   "pos": 10,
+   "name": "Returns",
+   "pj": 31,
+   "dg": -2,
+   "pts": 44,
+   "isNyto": false
+  },
+  {
+   "pos": 11,
+   "name": "LaTribuFC",
+   "pj": 30,
+   "dg": 2,
+   "pts": 41,
+   "isNyto": false
+  },
+  {
+   "pos": 12,
+   "name": "RAPTOR GAMING",
+   "pj": 28,
+   "dg": -24,
+   "pts": 30,
+   "isNyto": false
+  },
+  {
+   "pos": 13,
+   "name": "Coruña eSports",
+   "pj": 32,
+   "dg": -29,
+   "pts": 29,
+   "isNyto": false
+  },
+  {
+   "pos": 14,
+   "name": "TITANES GAMING",
+   "pj": 30,
+   "dg": -42,
+   "pts": 27,
+   "isNyto": false
+  },
+  {
+   "pos": 15,
+   "name": "SINGUERLIN CF",
+   "pj": 27,
+   "dg": -21,
+   "pts": 25,
+   "isNyto": false
+  },
+  {
+   "pos": 16,
+   "name": "XI Esports",
+   "pj": 26,
+   "dg": -30,
+   "pts": 20,
+   "isNyto": false
+  },
+  {
+   "pos": 17,
+   "name": "R10 ESPORTS",
+   "pj": 31,
+   "dg": -66,
+   "pts": 13,
+   "isNyto": false
+  },
+  {
+   "pos": 18,
+   "name": "Default",
+   "pj": 32,
+   "dg": -32,
+   "pts": 0,
+   "isNyto": false
+  }
+ ],
+ "ecl": [
+  {
+   "pos": 1,
+   "name": "NYTO eSports",
+   "pj": 22,
+   "dg": 42,
+   "pts": 52,
+   "isNyto": true
+  },
+  {
+   "pos": 2,
+   "name": "Rikisimo Splash",
+   "pj": 22,
+   "dg": 27,
+   "pts": 44,
+   "isNyto": false
+  },
+  {
+   "pos": 3,
+   "name": "FC Tiempo Extra",
+   "pj": 22,
+   "dg": 0,
+   "pts": 41,
+   "isNyto": false
+  },
+  {
+   "pos": 4,
+   "name": "Zryn eSports",
+   "pj": 22,
+   "dg": 11,
+   "pts": 34,
+   "isNyto": false
+  },
+  {
+   "pos": 5,
+   "name": "Coruña eSports",
+   "pj": 22,
+   "dg": 4,
+   "pts": 34,
+   "isNyto": false
+  },
+  {
+   "pos": 6,
+   "name": "Veridian eClub",
+   "pj": 22,
+   "dg": 2,
+   "pts": 34,
+   "isNyto": false
+  },
+  {
+   "pos": 7,
+   "name": "BlackDr4gons",
+   "pj": 22,
+   "dg": 2,
+   "pts": 29,
+   "isNyto": false
+  },
+  {
+   "pos": 8,
+   "name": "RB United 24",
+   "pj": 22,
+   "dg": -18,
+   "pts": 25,
+   "isNyto": false
+  },
+  {
+   "pos": 9,
+   "name": "Iberican Armour",
+   "pj": 22,
+   "dg": -10,
+   "pts": 22,
+   "isNyto": false
+  },
+  {
+   "pos": 10,
+   "name": "Black Owls FC",
+   "pj": 22,
+   "dg": -26,
+   "pts": 20,
+   "isNyto": false
+  },
+  {
+   "pos": 11,
+   "name": "DreamTeam CPG",
+   "pj": 22,
+   "dg": -18,
+   "pts": 19,
+   "isNyto": false
+  },
+  {
+   "pos": 12,
+   "name": "Spartans Elevens",
+   "pj": 22,
+   "dg": -16,
+   "pts": 16,
+   "isNyto": false
+  }
+ ]
+}

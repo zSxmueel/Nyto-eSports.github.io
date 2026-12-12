@@ -32,13 +32,25 @@ def fetch_ranking(url):
         print(f"Error cargando {url}: {e}")
         return []
 
-data = {}
+# Se parte del archivo actual para NO perder lo que no se descarga aquí (p. ej. la clasificación "vpg"
+# o la etiqueta "actualizado", que se editan a mano) ni pisar una liga si la web falla.
+try:
+    with open('clasificaciones.json', 'r', encoding='utf-8') as f:
+        data = json.load(f)
+    if not isinstance(data, dict):
+        data = {}
+except Exception:
+    data = {}
+
+before = json.dumps(data, ensure_ascii=False, sort_keys=True)
 for league, url in URLS.items():
     teams = fetch_ranking(url)
     if teams:
         data[league] = teams
 
-if data:
+if json.dumps(data, ensure_ascii=False, sort_keys=True) != before:
     with open('clasificaciones.json', 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
     print("Clasificaciones actualizadas con éxito.")
+else:
+    print("Sin cambios en las clasificaciones.")

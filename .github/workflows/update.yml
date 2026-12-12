@@ -5,6 +5,13 @@ on:
     - cron: '0 0,12 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
+concurrency:
+  group: update-clasificaciones
+  cancel-in-progress: false
+
 jobs:
   update-data:
     runs-on: ubuntu-latest
@@ -24,4 +31,5 @@ jobs:
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           git add clasificaciones.json
           git commit -m "Auto-update clasificaciones" || exit 0
+          git pull --rebase origin main
           git push
