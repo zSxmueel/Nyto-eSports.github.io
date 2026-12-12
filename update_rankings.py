@@ -8,28 +8,49 @@ URLS = {
     "afj": "https://eafcstats.es/competitions/256"
 }
 
-def fetch_ranking(url):
-    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+HEADERS = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
+    'Accept': 'text/html,application/xhtml+xml',
+    'Accept-Language': 'es-ES,es;q=0.9',
+}
+
+def to_int(text):
+    t = text.strip().replace('\u2212', '-').replace('+', '')
     try:
-        html = urllib.request.urlopen(req).read().decode('utf-8')
+        return int(t)
+    except ValueError:
+        return None
+
+def fetch_ranking(url):
+    """Devuelve la clasificación o [] si algo no cuadra (así nunca se publican datos a cero)."""
+    req = urllib.request.Request(url, headers=HEADERS)
+    try:
+        html = urllib.request.urlopen(req, timeout=30).read().decode('utf-8')
         soup = BeautifulSoup(html, 'html.parser')
+        table = soup.find('table')
+        if table is None:
+            raise ValueError('no se encontró la tabla de clasificación')
+        # Columnas localizadas por el nombre de la cabecera (con respaldo a las posiciones habituales)
+        heads = [th.get_text(strip=True).lower() for th in table.find_all('th')]
+        idx = {h: n for n, h in enumerate(heads)}
+        i_name, i_pj, i_dg, i_pts = idx.get('equipo', 1), idx.get('pj', 2), idx.get('dg', 8), idx.get('pts', 9)
         teams = []
-        rows = soup.find_all('tr')
-        pos = 1
-        for row in rows:
+        for row in table.find_all('tr'):
             cols = row.find_all('td')
-            # Verificamos que tenga al menos las 10 columnas de la tabla oficial
-            if len(cols) >= 10:
-                name = cols[1].text.strip()
-                pj = int(cols[2].text.strip() or 0)
-                dg = int(cols[8].text.strip() or 0)  # Columna DG real
-                pts = int(cols[9].text.strip() or 0) # Columna PTS real
-                is_nyto = "nyto" in name.lower()
-                teams.append({"pos": pos, "name": name, "pj": pj, "dg": dg, "pts": pts, "isNyto": is_nyto})
-                pos += 1
+            if len(cols) <= max(i_name, i_pj, i_dg, i_pts):
+                continue
+            name = cols[i_name].get_text(strip=True)
+            pj, dg, pts = to_int(cols[i_pj].get_text()), to_int(cols[i_dg].get_text()), to_int(cols[i_pts].get_text())
+            if not name or pj is None or dg is None or pts is None:
+                raise ValueError('fila no válida: %r' % [c.get_text(strip=True) for c in cols])
+            teams.append({"pos": len(teams) + 1, "name": name, "pj": pj, "dg": dg, "pts": pts, "isNyto": "nyto" in name.lower()})
+        if len(teams) < 4:
+            raise ValueError('solo %d filas: la página parece vacía o ha cambiado' % len(teams))
+        if sum(t['pj'] for t in teams) == 0 or all(t['pts'] == 0 for t in teams):
+            raise ValueError('todos los valores son 0: se descarta para no pisar datos buenos')
         return teams
     except Exception as e:
-        print(f"Error cargando {url}: {e}")
+        print(f"::warning::No se pudo actualizar {url}: {e}")
         return []
 
 # Se parte del archivo actual para NO perder lo que no se descarga aquí (p. ej. la clasificación "vpg"
