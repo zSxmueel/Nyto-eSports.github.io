@@ -377,6 +377,7 @@
         <li><a href="#" class="nav-link" onclick="switchTab('matches'); return false;">Partidos</a></li>
         <li><a href="#" class="nav-link" onclick="switchTab('stats'); return false;">Estadísticas</a></li>
         <li><a href="#" class="nav-link" onclick="switchTab('honours'); return false;">Palmarés</a></li>
+        <li><a href="#" class="nav-link" onclick="switchTab('draft'); return false;">Draft</a></li>
         <li><a href="#" class="nav-link" onclick="switchTab('socials'); return false;">Redes Sociales</a></li>
       </ul>
       <div class="lang-switch" id="langSwitch">
@@ -910,6 +911,12 @@
           <div class="trophy-detail">Nyto eSports • Temporada 2026</div>
         </div>
       </div>
+    </div>
+
+    <!-- DRAFT (vista pública de solo lectura: draft-publico.html) -->
+    <div id="draft" class="tab-content">
+      <div class="section-title">Draft Nyto eSports</div>
+      <iframe id="draft-frame" src="draft-publico.html?embed=1" title="Draft Nyto eSports" loading="lazy" style="width:100%; border:0; min-height:600px; background:transparent;"></iframe>
     </div>
 
     <!-- REDES SOCIALES -->
@@ -1456,5 +1463,14 @@
       muteBtn.textContent = audio.muted ? '🔇' : '🔊';
     }
   </script>
+<script>
+  /* Ajusta la altura del iframe del Draft al contenido que le llega desde draft-publico.html */
+  window.addEventListener('message', function (e) {
+    var f = document.getElementById('draft-frame');
+    if (!f || e.source !== f.contentWindow || !e.data || e.data.type !== 'draftH') return;
+    var h = parseInt(e.data.h, 10);
+    if (h > 200 && h < 20000) f.style.height = (h + 6) + 'px';
+  });
+</script>
 </body>
 </html>
