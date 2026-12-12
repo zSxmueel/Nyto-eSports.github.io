@@ -7,10 +7,10 @@
     "fecha": "26/10",
     "hora": "23:00",
     "tz": "CET",
-    "local": "NYTO eSports",
-    "visitante": "Coruña eSports",
-    "gl": 3,
-    "gv": 0,
+    "local": "Coruña eSports",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 3,
     "r": "V"
    },
    {
@@ -18,7 +18,7 @@
     "fecha": "26/10",
     "hora": "23:20",
     "tz": "CET",
-    "local": "Default",
+    "local": "BYE SP 2",
     "visitante": "NYTO eSports",
     "gl": 0,
     "gv": 1,
@@ -51,10 +51,10 @@
     "fecha": "28/10",
     "hora": "23:00",
     "tz": "CET",
-    "local": "Returns",
-    "visitante": "NYTO eSports",
-    "gl": 2,
-    "gv": 1,
+    "local": "NYTO eSports",
+    "visitante": "Returns",
+    "gl": 1,
+    "gv": 2,
     "r": "D"
    },
    {
@@ -62,8 +62,8 @@
     "fecha": "28/10",
     "hora": "23:20",
     "tz": "CET",
-    "local": "NYTO eSports",
-    "visitante": "Principality",
+    "local": "Principality",
+    "visitante": "NYTO eSports",
     "gl": 1,
     "gv": 1,
     "r": "E"
@@ -73,10 +73,10 @@
     "fecha": "29/10",
     "hora": "23:00",
     "tz": "CET",
-    "local": "NYTO eSports",
-    "visitante": "TITANES GAMING",
-    "gl": 5,
-    "gv": 0,
+    "local": "TITANES GAMING",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 5,
     "r": "V"
    },
    {
@@ -84,10 +84,10 @@
     "fecha": "29/10",
     "hora": "23:20",
     "tz": "CET",
-    "local": "NYTO eSports",
-    "visitante": "Kollision",
-    "gl": 4,
-    "gv": 0,
+    "local": "Kollision",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 4,
     "r": "V"
    },
    {
@@ -128,10 +128,10 @@
     "fecha": "03/11",
     "hora": "23:20",
     "tz": "CET",
-    "local": "BULLDOG RETURNS",
-    "visitante": "NYTO eSports",
-    "gl": 2,
-    "gv": 1,
+    "local": "NYTO eSports",
+    "visitante": "BULLDOG RETURNS",
+    "gl": 1,
+    "gv": 2,
     "r": "D"
    },
    {
@@ -139,10 +139,10 @@
     "fecha": "04/11",
     "hora": "23:00",
     "tz": "CET",
-    "local": "NYTO eSports",
-    "visitante": "Proeco eSports",
-    "gl": 0,
-    "gv": 4,
+    "local": "Proeco eSports",
+    "visitante": "NYTO eSports",
+    "gl": 4,
+    "gv": 0,
     "r": "D"
    },
    {
@@ -161,10 +161,10 @@
     "fecha": "16/11",
     "hora": "23:00",
     "tz": "CET",
-    "local": "R10 ESPORTS",
-    "visitante": "NYTO eSports",
-    "gl": 0,
-    "gv": 3,
+    "local": "NYTO eSports",
+    "visitante": "R10 ESPORTS",
+    "gl": 3,
+    "gv": 0,
     "r": "V"
    },
    {
@@ -183,10 +183,10 @@
     "fecha": "17/11",
     "hora": "23:00",
     "tz": "CET",
-    "local": "NYTO eSports",
-    "visitante": "LaTribuFC",
-    "gl": 1,
-    "gv": 0,
+    "local": "LaTribuFC",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
     "r": "V"
    },
    {
@@ -206,7 +206,7 @@
     "hora": "23:00",
     "tz": "CET",
     "local": "NYTO eSports",
-    "visitante": "Default",
+    "visitante": "BYE SP 2",
     "gl": 1,
     "gv": 0,
     "r": "V"
@@ -216,10 +216,10 @@
     "fecha": "18/11",
     "hora": "23:20",
     "tz": "CET",
-    "local": "SINGUERLIN CF",
-    "visitante": "NYTO eSports",
-    "gl": 0,
-    "gv": 1,
+    "local": "NYTO eSports",
+    "visitante": "SINGUERLIN CF",
+    "gl": 1,
+    "gv": 0,
     "r": "V"
    },
    {
@@ -227,10 +227,10 @@
     "fecha": "23/11",
     "hora": "23:00",
     "tz": "CET",
-    "local": "NYTO eSports",
-    "visitante": "Red Lock SP",
-    "gl": 1,
-    "gv": 0,
+    "local": "Red Lock SP",
+    "visitante": "NYTO eSports",
+    "gl": 0,
+    "gv": 1,
     "r": "V"
    },
    {
@@ -282,8 +282,8 @@
     "fecha": "25/11",
     "hora": "23:20",
     "tz": "CET",
-    "local": "Wabi Sabi",
-    "visitante": "NYTO eSports",
+    "local": "NYTO eSports",
+    "visitante": "Wabi Sabi",
     "gl": 2,
     "gv": 2,
     "r": "E"
@@ -304,10 +304,10 @@
     "fecha": "30/11",
     "hora": "23:20",
     "tz": "CET",
-    "local": "NYTO eSports",
-    "visitante": "TEAM SIGNAL",
-    "gl": 3,
-    "gv": 2,
+    "local": "TEAM SIGNAL",
+    "visitante": "NYTO eSports",
+    "gl": 2,
+    "gv": 3,
     "r": "V"
    },
    {
@@ -359,8 +359,8 @@
     "fecha": "09/12",
     "hora": "23:00",
     "tz": "CET",
-    "local": "NYTO eSports",
-    "visitante": "Legacy Gaming",
+    "local": "Legacy Gaming",
+    "visitante": "NYTO eSports",
     "gl": 1,
     "gv": 1,
     "r": "E"
@@ -2532,5 +2532,5 @@
   }
  },
  "palmares": [],
- "actualizado": "12/12/2026 10:47"
+ "actualizado": "12/12/2026 10:54"
 }
