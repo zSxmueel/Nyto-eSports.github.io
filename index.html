@@ -508,7 +508,7 @@ html{scrollbar-width:thin;scrollbar-color:#ff1a2a #0b0d14}
 *::-webkit-scrollbar-thumb:hover{background:#ff5566}
 *::-webkit-scrollbar-corner{background:#0b0d14}
 /* ===== v2d: once ideal y estadísticas avanzadas ===== */
-#best-xi,#adv-stats{margin-top:2rem}
+#best-xi,#eq-stats{margin-top:2rem}
 .xi-wrap{display:flex;flex-direction:column;align-items:center;margin:1.2rem 0 1.6rem}
 .xi-sub{color:var(--text-muted);font-size:.85rem;margin:-.2rem 0 .9rem;text-align:center}
 .xi-pitch{position:relative;width:100%;max-width:560px;aspect-ratio:3/4;border-radius:16px;border:2px solid var(--primary);box-shadow:0 0 28px var(--primary-glow);overflow:hidden;background:repeating-linear-gradient(180deg,#0f2a1a 0 12.5%,#0c2315 12.5% 25%)}
@@ -518,12 +518,12 @@ html{scrollbar-width:thin;scrollbar-color:#ff1a2a #0b0d14}
 .xi-p b{font-size:clamp(.62rem,1.7vw,.82rem);margin-top:.2rem;text-shadow:0 1px 3px #000;overflow-wrap:anywhere;line-height:1.1}
 .xi-p em.xi-t{font-style:normal;font-size:.58rem;letter-spacing:.5px;color:#9aa3b8;font-weight:700}
 .xi-p i{font-style:normal;font-size:.7rem;background:rgba(0,0,0,.65);border:1px solid rgba(255,210,77,.6);color:#ffe08a;border-radius:999px;padding:0 .4rem;margin-top:.15rem;font-weight:700}
-.adv-box{margin:1.2rem 0 1.6rem}
-.adv-tbl{width:100%;border-collapse:collapse;font-size:.9rem;margin:.4rem 0 1rem}
-.adv-tbl th{color:var(--text-muted);font-weight:600;font-size:.72rem;text-transform:uppercase;padding:.35rem .4rem;text-align:center}
-.adv-tbl th:first-child,.adv-tbl td:first-child{text-align:left}
-.adv-tbl td{padding:.4rem;text-align:center;border-top:1px solid rgba(255,255,255,.06)}
-.adv-scroll{overflow-x:auto}
+.eq-box{margin:1.2rem 0 1.6rem}
+.eq-tbl{width:100%;border-collapse:collapse;font-size:.9rem;margin:.4rem 0 1rem}
+.eq-tbl th{color:var(--text-muted);font-weight:600;font-size:.72rem;text-transform:uppercase;padding:.35rem .4rem;text-align:center}
+.eq-tbl th:first-child,.eq-tbl td:first-child{text-align:left}
+.eq-tbl td{padding:.4rem;text-align:center;border-top:1px solid rgba(255,255,255,.06)}
+.eq-scroll{overflow-x:auto}
 @media(max-width:520px){.xi-p b{font-size:.56rem;letter-spacing:-.2px}.xi-p{width:28%}}
 .install-btn{display:none}
 .install-btn.on{display:inline-flex}
@@ -1099,7 +1099,7 @@ html{scrollbar-width:thin;scrollbar-color:#ff1a2a #0b0d14}
       </div>
       <div class="cmp-box" id="compare-box"></div>
       <div id="best-xi"></div>
-      <div id="adv-stats"></div>
+      <div id="eq-stats"></div>
     </div>
 
     <!-- PALMARÉS -->
@@ -2098,7 +2098,7 @@ html{scrollbar-width:thin;scrollbar-color:#ff1a2a #0b0d14}
 
     /* ====================== v2d: estadísticas avanzadas ====================== */
     function renderPlusAdv() {
-      const box = document.getElementById('adv-stats'); if (!box) return;
+      const box = document.getElementById('eq-stats'); if (!box) return;
       const d = window.__datos; if (!d || !d.partidos) { box.innerHTML = ''; return; }
       const all = [];
       ['vpg', 'vpcl', 'afj', 'ecl'].forEach(lg => d.partidos[lg].forEach(m => { if (!m.r || m.r === 'P' || m.gl == null) return; const nl = /nyto/i.test(m.local), gf = nl ? m.gl : m.gv, gc = nl ? m.gv : m.gl; all.push({ lg, home: nl, gf, gc, r: gf > gc ? 'V' : gf < gc ? 'D' : 'E', ts: plusDateTs(m.fecha) + (parseInt(String(m.hora).slice(0, 2), 10) || 0) * 3600000 + (parseInt(String(m.hora).slice(3, 5), 10) || 0) * 60000, j: m.j }); }));
@@ -2108,8 +2108,8 @@ html{scrollbar-width:thin;scrollbar-color:#ff1a2a #0b0d14}
       const big = list => list.reduce((b, x) => (x.gf - x.gc > (b ? b.gf - b.gc : -99) ? x : b), null);
       const row = (name, list) => { const s = sum(list), g = big(list); return '<tr><td>' + plusEsc(name) + '</td><td>' + s.n + '</td><td>' + s.v + '-' + s.e + '-' + s.l + '</td><td>' + s.gf + '</td><td>' + s.gc + '</td><td>' + (s.gf - s.gc > 0 ? '+' : '') + (s.gf - s.gc) + '</td><td>' + s.pct + '%</td><td>' + streak(list) + '</td><td>' + (g ? g.gf + '-' + g.gc : '–') + '</td></tr>'; };
       const head = '<tr><th></th><th>' + plusEsc(tr('PJ')) + '</th><th>' + plusEsc(tr('V-E-D')) + '</th><th>GF</th><th>GC</th><th>DG</th><th>%</th><th>' + plusEsc(tr('Racha sin perder')) + '</th><th>' + plusEsc(tr('Mayor victoria')) + '</th></tr>';
-      const comp = '<div class="adv-scroll"><table class="adv-tbl">' + head + ['vpg', 'vpcl', 'afj', 'ecl'].map(lg => row(lg.toUpperCase(), all.filter(x => x.lg === lg))).join('') + row(tr('Total'), all) + '</table></div>';
-      const ha = '<div class="adv-scroll"><table class="adv-tbl">' + head + row(tr('Como local'), all.filter(x => x.home)) + row(tr('Como visitante'), all.filter(x => !x.home)) + '</table></div>';
+      const comp = '<div class="eq-scroll"><table class="eq-tbl">' + head + ['vpg', 'vpcl', 'afj', 'ecl'].map(lg => row(lg.toUpperCase(), all.filter(x => x.lg === lg))).join('') + row(tr('Total'), all) + '</table></div>';
+      const ha = '<div class="eq-scroll"><table class="eq-tbl">' + head + row(tr('Como local'), all.filter(x => x.home)) + row(tr('Como visitante'), all.filter(x => !x.home)) + '</table></div>';
       const ord = all.slice().sort((a, b) => a.ts - b.ts); let cf = 0, cc = 0; const F = [0], C = [0];
       ord.forEach(x => { cf += x.gf; cc += x.gc; F.push(cf); C.push(cc); });
       const W = 640, H = 220, pl = 36, pr = 10, pt = 12, pb = 24, mx = Math.max(cf, cc, 1), n = F.length - 1;
@@ -2118,7 +2118,7 @@ html{scrollbar-width:thin;scrollbar-color:#ff1a2a #0b0d14}
       let grid = ''; for (let k = 0; k <= 4; k++) { const v = Math.round(mx * k / 4), y = Y(v); grid += '<line x1="' + pl + '" x2="' + (W - pr) + '" y1="' + y + '" y2="' + y + '" stroke="rgba(255,255,255,.08)"/><text x="' + (pl - 6) + '" y="' + (y + 4) + '" fill="#8c93a8" font-size="11" text-anchor="end">' + v + '</text>'; }
       const svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;background:#0b0d14;border-radius:10px">' + grid + '<path d="' + path(C) + '" fill="none" stroke="#3b82f6" stroke-width="2.2"/><path d="' + path(F) + '" fill="none" stroke="#ff5566" stroke-width="2.6"/><text x="' + (W - pr) + '" y="' + (H - 6) + '" fill="#8c93a8" font-size="11" text-anchor="end">' + plusEsc(tf('{n} partidos', { n })) + '</text></svg>' +
         '<div class="chip-row" style="margin-top:.4rem"><span style="font-size:.8rem;color:#ff5566">● ' + plusEsc(tr('Goles a favor (acumulados)')) + ' ' + cf + '</span><span style="font-size:.8rem;color:#3b82f6">● ' + plusEsc(tr('Goles en contra (acumulados)')) + ' ' + cc + '</span></div>';
-      box.innerHTML = '<div class="section-title" style="margin-top:0">' + plusEsc(tr('Estadísticas avanzadas del equipo')) + '</div><div class="adv-box"><div class="perf-box" style="border-top:0;padding-top:0"><h4>' + plusEsc(tr('Por competición')) + '</h4>' + comp + '<h4>' + plusEsc(tr('Local y visitante')) + '</h4>' + ha + '<h4>' + plusEsc(tr('Evolución de los goles')) + '</h4>' + svg + '</div></div>';
+      box.innerHTML = '<div class="section-title" style="margin-top:0">' + plusEsc(tr('Estadísticas avanzadas del equipo')) + '</div><div class="eq-box"><div class="perf-box" style="border-top:0;padding-top:0"><h4>' + plusEsc(tr('Por competición')) + '</h4>' + comp + '<h4>' + plusEsc(tr('Local y visitante')) + '</h4>' + ha + '<h4>' + plusEsc(tr('Evolución de los goles')) + '</h4>' + svg + '</div></div>';
     }
 
 
