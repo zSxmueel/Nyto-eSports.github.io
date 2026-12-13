@@ -229,6 +229,47 @@ def aviso(texto):
     print('::warning::' + texto)
 
 
+# Un jugador que ha cambiado de nombre en EA FC Stats (alias -> nombre actual, en minúsculas)
+ALIAS_JUGADORES = {'djrioam': 'm4riiette'}
+
+
+def unir_alias(jugadores):
+    """Suma en un solo jugador las cuentas con nombres distintos (djrioam = m4riiette)."""
+    for viejo, actual in ALIAS_JUGADORES.items():
+        v = jugadores.pop(viejo, None)
+        if not v:
+            continue
+        a = jugadores.setdefault(actual, {'nombre': v['nombre'], 'goles': {}, 'asistencias': {}, 'notas': {}, 'mvps': 0})
+        for campo in ('goles', 'asistencias'):
+            for liga, n in v[campo].items():
+                a[campo][liga] = a[campo].get(liga, 0) + n
+        for liga, lst in v['notas'].items():
+            a['notas'].setdefault(liga, []).extend(lst)
+        a['mvps'] += v['mvps']
+    return jugadores
+
+
+def conservar_extras(nuevo, anterior):
+    """Campos que se rellenan a mano (con 'actualiza todo') y que este script no calcula:
+    la Copa VPCL, los partidos jugados reales por jugador, el detalle de cada partido ('jug')
+    y los partidos de VPG, que salen de la web oficial de VPG España. Así una ejecución
+    automática no los borra."""
+    if 'copa' in anterior:
+        nuevo['copa'] = anterior['copa']
+    for k, v in anterior.get('jugadores', {}).items():
+        if k in nuevo['jugadores'] and 'partidos' in v:
+            nuevo['jugadores'][k]['partidos'] = v['partidos']
+    if anterior.get('partidos', {}).get('vpg'):
+        nuevo['partidos']['vpg'] = anterior['partidos']['vpg']
+    for liga, lista in nuevo['partidos'].items():
+        previos = {(m.get('local'), m.get('visitante'), m.get('fecha')): m for m in anterior.get('partidos', {}).get(liga, [])}
+        for m in lista:
+            q = previos.get((m.get('local'), m.get('visitante'), m.get('fecha')))
+            if q and 'jug' in q and 'jug' not in m:
+                m['jug'] = q['jug']
+
+
+
 def main(directorio='.'):
     ruta_datos = os.path.join(directorio, 'datos_nyto.json')
     ruta_cache = os.path.join(directorio, 'datos_cache.json')
@@ -288,7 +329,9 @@ def main(directorio='.'):
     jugadores = agregar_jugadores(jugados, cache)
     palmares = calcular_palmares(competiciones, cargar_json(ruta_clasif, {}))
 
+    jugadores = unir_alias(jugadores)
     nuevo = {'fuente': TEAM_URL, 'partidos': partidos, 'jugadores': jugadores, 'palmares': palmares}
+    conservar_extras(nuevo, anterior)
     base = {k: v for k, v in anterior.items() if k != 'actualizado'}
     if base != nuevo:
         nuevo['actualizado'] = datetime.now(MADRID or timezone.utc).strftime('%d/%m/%Y %H:%M')
