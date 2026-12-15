@@ -1256,7 +1256,8 @@ html{scrollbar-width:thin;scrollbar-color:#ff1a2a #0b0d14}
       const month = parts.find(p => p.type === 'month').value.padStart(2, '0');
       const todayStr = `${day}/${month}`;
 
-      const allMatchCards = document.querySelectorAll('.match-card-mini[data-date]');
+      // Se excluyen las tarjetas que ya están en el propio contenedor (si no, al llamar varias veces a esta función se duplicaban)
+      const allMatchCards = Array.from(document.querySelectorAll('.match-card-mini[data-date]')).filter(c => !container.contains(c));
       let todayMatches = [];
 
       allMatchCards.forEach(card => {
