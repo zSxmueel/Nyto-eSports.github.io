@@ -1,5 +1,5 @@
 {
-  "actualizado": "12/12/2026 · hasta el 09/12",
+  "actualizado": "15/12/2026 · hasta el 14/12",
   "vpcl": [
     {
       "pos": 1,
@@ -12,25 +12,25 @@
     {
       "pos": 2,
       "name": "RCD ROBACOBRE",
-      "pj": 23,
-      "dg": 38,
-      "pts": 60,
+      "pj": 24,
+      "dg": 39,
+      "pts": 63,
       "isNyto": false
     },
     {
       "pos": 3,
       "name": "NYTO eSports",
-      "pj": 23,
-      "dg": 25,
-      "pts": 52,
+      "pj": 24,
+      "dg": 26,
+      "pts": 55,
       "isNyto": true
     },
     {
       "pos": 4,
       "name": "Novaskil FC",
-      "pj": 23,
+      "pj": 24,
       "dg": 13,
-      "pts": 51,
+      "pts": 52,
       "isNyto": false
     },
     {
@@ -44,16 +44,16 @@
     {
       "pos": 6,
       "name": "ADICTOS CF",
-      "pj": 25,
+      "pj": 26,
       "dg": -4,
-      "pts": 43,
+      "pts": 44,
       "isNyto": false
     },
     {
       "pos": 7,
       "name": "Venus Esports",
-      "pj": 24,
-      "dg": 4,
+      "pj": 25,
+      "dg": 3,
       "pts": 39,
       "isNyto": false
     },
@@ -68,8 +68,8 @@
     {
       "pos": 9,
       "name": "Iberican Armour",
-      "pj": 23,
-      "dg": -10,
+      "pj": 24,
+      "dg": -11,
       "pts": 30,
       "isNyto": false
     },
