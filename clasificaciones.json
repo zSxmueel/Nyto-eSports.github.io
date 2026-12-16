@@ -1,36 +1,36 @@
 {
-  "actualizado": "15/12/2026 · hasta el 14/12",
+  "actualizado": "17/12/2026 · hasta el 15/12",
   "vpcl": [
     {
       "pos": 1,
       "name": "Rikisimo Splash",
-      "pj": 25,
-      "dg": 34,
-      "pts": 66,
+      "pj": 26,
+      "dg": 36,
+      "pts": 69,
       "isNyto": false
     },
     {
       "pos": 2,
       "name": "RCD ROBACOBRE",
-      "pj": 24,
+      "pj": 26,
       "dg": 39,
-      "pts": 63,
+      "pts": 65,
       "isNyto": false
     },
     {
       "pos": 3,
       "name": "NYTO eSports",
-      "pj": 24,
+      "pj": 25,
       "dg": 26,
-      "pts": 55,
+      "pts": 56,
       "isNyto": true
     },
     {
       "pos": 4,
       "name": "Novaskil FC",
-      "pj": 24,
-      "dg": 13,
-      "pts": 52,
+      "pj": 26,
+      "dg": 12,
+      "pts": 53,
       "isNyto": false
     },
     {
@@ -52,9 +52,9 @@
     {
       "pos": 7,
       "name": "Venus Esports",
-      "pj": 25,
-      "dg": 3,
-      "pts": 39,
+      "pj": 26,
+      "dg": 4,
+      "pts": 42,
       "isNyto": false
     },
     {
@@ -68,8 +68,8 @@
     {
       "pos": 9,
       "name": "Iberican Armour",
-      "pj": 24,
-      "dg": -11,
+      "pj": 25,
+      "dg": -13,
       "pts": 30,
       "isNyto": false
     },

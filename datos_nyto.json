@@ -4104,7 +4104,88 @@
     "tz": "CET",
     "local": "RCD ROBACOBRE",
     "visitante": "NYTO eSports",
-    "r": "P"
+    "r": "E",
+    "gl": 0,
+    "gv": 0,
+    "jug": [
+     [
+      "Lodakirr",
+      0,
+      0,
+      7.5,
+      1
+     ],
+     [
+      "Nytoilcapitano",
+      0,
+      0,
+      7.4,
+      0
+     ],
+     [
+      "whaleskillers",
+      0,
+      0,
+      7,
+      0
+     ],
+     [
+      "zSxmueeel-",
+      0,
+      0,
+      7,
+      0
+     ],
+     [
+      "chr21a",
+      0,
+      0,
+      6.9,
+      0
+     ],
+     [
+      "Monkey_D_gameer",
+      0,
+      0,
+      6.7,
+      0
+     ],
+     [
+      "xCabelloBF",
+      0,
+      0,
+      6.7,
+      0
+     ],
+     [
+      "patas_saladas0",
+      0,
+      0,
+      6.4,
+      0
+     ],
+     [
+      "AlvaroG18X",
+      0,
+      0,
+      6.3,
+      0
+     ],
+     [
+      "Jimmi_Baek",
+      0,
+      0,
+      5.9,
+      0
+     ],
+     [
+      "CerealSquash664",
+      0,
+      0,
+      5.8,
+      0
+     ]
+    ]
    },
    {
     "j": 26,
@@ -7851,7 +7932,8 @@
      8.0,
      7.1,
      8.1,
-     8.2
+     8.2,
+     7.4
     ],
     "afj": [
      8.8,
@@ -7900,7 +7982,7 @@
    "mvps": 12,
    "partidos": {
     "vpg": 28,
-    "vpcl": 16,
+    "vpcl": 17,
     "afj": 19,
     "ecl": 20
    }
@@ -7948,7 +8030,8 @@
      7.6,
      7.6,
      6.9,
-     7
+     7,
+     6.9
     ],
     "afj": [
      6.9,
@@ -7983,7 +8066,7 @@
    "mvps": 4,
    "partidos": {
     "vpg": 16,
-    "vpcl": 10,
+    "vpcl": 11,
     "afj": 13,
     "ecl": 12
    }
@@ -8138,7 +8221,8 @@
      10.0,
      7.1,
      7.6,
-     6.9
+     6.9,
+     5.8
     ],
     "afj": [
      8.1,
@@ -8187,7 +8271,7 @@
    "mvps": 5,
    "partidos": {
     "vpg": 28,
-    "vpcl": 16,
+    "vpcl": 17,
     "afj": 19,
     "ecl": 20
    }
@@ -8512,6 +8596,7 @@
      7.7,
      7.0,
      7.5,
+     7,
      7
     ],
     "afj": [
@@ -8554,7 +8639,7 @@
    "mvps": 7,
    "partidos": {
     "vpg": 24,
-    "vpcl": 15,
+    "vpcl": 16,
     "afj": 16,
     "ecl": 16
    }
@@ -8715,7 +8800,8 @@
      6.8,
      6.9,
      6.1,
-     6
+     6,
+     7
     ],
     "afj": [
      7.3,
@@ -8744,7 +8830,7 @@
    "mvps": 4,
    "partidos": {
     "vpg": 14,
-    "vpcl": 8,
+    "vpcl": 9,
     "afj": 9,
     "ecl": 10
    }
@@ -8925,7 +9011,8 @@
      8.2,
      8.0,
      7.5,
-     7.5
+     7.5,
+     6.7
     ],
     "afj": [
      7.9,
@@ -8950,7 +9037,7 @@
    "mvps": 0,
    "partidos": {
     "vpg": 12,
-    "vpcl": 7,
+    "vpcl": 8,
     "afj": 7,
     "ecl": 8
    }
@@ -9011,7 +9098,8 @@
      6.0,
      10.0,
      7.4,
-     9.7
+     9.7,
+     5.9
     ],
     "afj": [
      5.7,
@@ -9053,7 +9141,7 @@
    "mvps": 12,
    "partidos": {
     "vpg": 27,
-    "vpcl": 12,
+    "vpcl": 13,
     "afj": 16,
     "ecl": 16
    }
@@ -9088,7 +9176,8 @@
      7.2,
      6.2,
      7.4,
-     6.6
+     6.6,
+     6.7
     ],
     "afj": [
      6.1,
@@ -9109,7 +9198,7 @@
    "mvps": 0,
    "partidos": {
     "vpg": 10,
-    "vpcl": 4,
+    "vpcl": 5,
     "afj": 5,
     "ecl": 6
    }
@@ -9138,7 +9227,8 @@
     ],
     "vpcl": [
      6.8,
-     6.8
+     6.8,
+     6.4
     ],
     "afj": [
      7.2,
@@ -9155,14 +9245,74 @@
    "mvps": 2,
    "partidos": {
     "vpg": 6,
-    "vpcl": 2,
+    "vpcl": 3,
     "afj": 4,
     "ecl": 3
+   }
+  },
+  "lodakirr": {
+   "nombre": "Lodakirr",
+   "goles": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "asistencias": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "notas": {
+    "vpg": [],
+    "vpcl": [
+     7.5
+    ],
+    "afj": [],
+    "ecl": []
+   },
+   "mvps": 1,
+   "partidos": {
+    "vpg": 0,
+    "vpcl": 1,
+    "afj": 0,
+    "ecl": 0
+   }
+  },
+  "alvarog18x": {
+   "nombre": "AlvaroG18X",
+   "goles": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "asistencias": {
+    "vpg": 0,
+    "vpcl": 0,
+    "afj": 0,
+    "ecl": 0
+   },
+   "notas": {
+    "vpg": [],
+    "vpcl": [
+     6.3
+    ],
+    "afj": [],
+    "ecl": []
+   },
+   "mvps": 0,
+   "partidos": {
+    "vpg": 0,
+    "vpcl": 1,
+    "afj": 0,
+    "ecl": 0
    }
   }
  },
  "palmares": [],
- "actualizado": "15/12/2026 21:40",
+ "actualizado": "17/12/2026 00:45",
  "copa": [
   {
    "competicion": "Copa VPCL",
